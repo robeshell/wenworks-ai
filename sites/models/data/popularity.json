@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:40:03.079Z",
+  "updatedAt": "2026-12-01T01:47:03.052Z",
   "source": "OpenRouter",
   "window": "top-weekly",
   "items": [
@@ -122,8 +122,8 @@
       "provider": "MiniMax",
       "providerSlug": "minimax",
       "contextLength": 1048576,
-      "inputPerMillion": 0.075,
-      "outputPerMillion": 0.3,
+      "inputPerMillion": 0.15,
+      "outputPerMillion": 0.6,
       "inputModalities": [
         "text",
         "image",
@@ -532,6 +532,23 @@
     },
     {
       "rank": 29,
+      "id": "z-ai/glm-5.2",
+      "canonicalSlug": "z-ai/glm-5.2-20260616",
+      "name": "GLM 5.2",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.007,
+      "outputPerMillion": 5.800000000000001,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 30,
       "id": "stepfun/step-5-preview",
       "canonicalSlug": "stepfun/step-5-preview-20261008",
       "name": "Step 5 Preview",
@@ -544,23 +561,6 @@
         "text",
         "image",
         "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 30,
-      "id": "z-ai/glm-5.2",
-      "canonicalSlug": "z-ai/glm-5.2-20260616",
-      "name": "GLM 5.2",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.007,
-      "outputPerMillion": 5.800000000000001,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -605,6 +605,25 @@
     },
     {
       "rank": 33,
+      "id": "moonshotai/kimi-k3",
+      "canonicalSlug": "moonshotai/kimi-k3-20260715",
+      "name": "Kimi K3",
+      "provider": "MoonshotAI",
+      "providerSlug": "moonshotai",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.192,
+      "outputPerMillion": 16,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 34,
       "id": "xiaomi/mimo-v2.6-pro",
       "canonicalSlug": "xiaomi/mimo-v2.6-pro-20260921",
       "name": "MiMo-V2.6-Pro",
@@ -618,25 +637,6 @@
         "image",
         "video",
         "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 34,
-      "id": "moonshotai/kimi-k3",
-      "canonicalSlug": "moonshotai/kimi-k3-20260715",
-      "name": "Kimi K3",
-      "provider": "MoonshotAI",
-      "providerSlug": "moonshotai",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.192,
-      "outputPerMillion": 16,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
       ],
       "outputModalities": [
         "text"
@@ -822,7 +822,7 @@
       "providerSlug": "deepseek",
       "contextLength": 1048576,
       "inputPerMillion": 0.888188,
-      "outputPerMillion": 1.5369000000000002,
+      "outputPerMillion": 1.5082,
       "inputModalities": [
         "text"
       ],

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T07:47:31.374Z",
+  "updatedAt": "2026-12-01T01:47:01.481Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -787,6 +787,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "step-5",
+      "modelId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+      "name": "Step 5",
+      "provider": "StepFun",
+      "creatorLogo": "/img/logos/stepfun.svg",
+      "contextLength": null,
+      "inputPerMillion": 1,
+      "outputPerMillion": 2.7,
+      "intelligenceIndex": 40.4,
+      "isOpenWeights": null,
+      "releaseDate": "2026-11-30",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "claude-fable-5-1-low",
       "modelId": "05776db7-f5c0-40f7-b824-079160f8cfa8",
       "name": "Claude Fable 5.1 (Low, Default Fallback)",
@@ -1011,6 +1025,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "ernie-5-5-flash",
+      "modelId": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+      "name": "ERNIE 5.5 Flash Preview",
+      "provider": "Baidu",
+      "creatorLogo": "",
+      "contextLength": null,
+      "inputPerMillion": 0.28,
+      "outputPerMillion": 1.13,
+      "intelligenceIndex": 31.3,
+      "isOpenWeights": null,
+      "releaseDate": "2026-11-23",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "grok-4-7-low",
       "modelId": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
       "name": "Grok 4.7 (Low)",
@@ -1207,7 +1235,7 @@
       "huggingFaceUrl": null
     },
     {
-      "id": "step-5",
+      "id": "step-5-preview",
       "modelId": "094ea3e3-ce41-419e-8bd1-723389663158",
       "name": "Step 5 Preview",
       "provider": "StepFun",
@@ -1386,6 +1414,20 @@
       "intelligenceIndex": 23.5,
       "isOpenWeights": false,
       "releaseDate": "2026-09-22",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "quasar-1-2-358b",
+      "modelId": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
+      "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
+      "provider": "Multiverse Computing",
+      "creatorLogo": "",
+      "contextLength": null,
+      "inputPerMillion": 0.11,
+      "outputPerMillion": 0.33,
+      "intelligenceIndex": 23.1,
+      "isOpenWeights": null,
+      "releaseDate": "2026-10-07",
       "huggingFaceUrl": null
     },
     {
@@ -1932,6 +1974,20 @@
       "intelligenceIndex": 4.3,
       "isOpenWeights": true,
       "releaseDate": "2026-03-16",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "gemma-4-26b-a4b",
+      "modelId": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+      "name": "Gemma 4 26B A4B (Reasoning)",
+      "provider": "Google",
+      "creatorLogo": "/img/logos/google.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.09,
+      "outputPerMillion": 0.3,
+      "intelligenceIndex": 4,
+      "isOpenWeights": null,
+      "releaseDate": "2026-04-02",
       "huggingFaceUrl": null
     },
     {

@@ -1,6 +1,6 @@
-大模型梯队榜更新（11月25日）
+大模型梯队榜更新（12月1日）
 
 第一梯队：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon、Gemini 4 Carbon
-本期梯队没有变化。
+新上榜：Step 5（第五梯队）
 
 数据：Artificial Analysis Intelligence Index
