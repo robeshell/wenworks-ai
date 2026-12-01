@@ -60,6 +60,9 @@ jobs:
             echo "Nothing new to commit."
           else
             git commit -m "chore: weekly issue"
+            # 构建时 --hot 会改写 sites/home/data/hot.json 之类不提交的文件，
+            # 留在工作区会让 pull --rebase 拒绝执行。站已经构建进 dist/，这里丢掉它们。
+            git checkout -- .
             git pull --rebase origin main
             git push
           fi
