@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "date": "2026-12-01",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "Mods 参考",
+  "url": "https://code.claude.com/docs/zh-CN/plugins/mods/reference"
+ }
+]

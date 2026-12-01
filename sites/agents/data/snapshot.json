@@ -98,7 +98,7 @@
   "https://code.claude.com/docs/zh-CN/plugins/cli-hints": "从您的 CLI 推荐您的插件",
   "https://code.claude.com/docs/zh-CN/plugins/mods/overview": "Mods 概览",
   "https://code.claude.com/docs/zh-CN/plugins/mods/create": "创建一个 mod",
-  "https://code.claude.com/docs/zh-CN/plugins/mods/reference": "mod 参考",
+  "https://code.claude.com/docs/zh-CN/plugins/mods/reference": "Mods 参考",
   "https://code.claude.com/docs/zh-CN/plugins/mods/interface": "使用 mod 在界面中绘制",
   "https://code.claude.com/docs/zh-CN/plugins/mods/gallery": "mod 界面元素图库",
   "https://code.claude.com/docs/zh-CN/plugins/mods/events": "使用 mod 响应事件",
