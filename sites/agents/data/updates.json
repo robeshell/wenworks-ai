@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-02",
+  "agent": "Claude Code",
+  "type": "removed",
+  "title": "Slack 中的 Claude Code",
+  "url": "https://code.claude.com/docs/zh-CN/slack"
+ },
+ {
+  "date": "2026-12-02",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Migrate from Claude Code",
+  "url": "https://antigravity.google/docs/migration/claude-code"
+ },
+ {
+  "date": "2026-12-02",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Migrate from Codex",
+  "url": "https://antigravity.google/docs/migration/codex"
+ },
+ {
+  "date": "2026-12-02",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Migrate from Cursor",
+  "url": "https://antigravity.google/docs/migration/cursor"
+ },
+ {
   "date": "2026-12-01",
   "agent": "Claude Code",
   "type": "renamed",
