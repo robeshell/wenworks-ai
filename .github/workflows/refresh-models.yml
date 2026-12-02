@@ -2,9 +2,10 @@ name: Refresh model data
 
 # 每天两次从 Artificial Analysis 和 OpenRouter 刷新模型数据（免费 API 每天 100 次）。
 # 需要仓库 Secret：AA_API_KEY。提交之后由 Deploy site 重新发布。
+# 不放在整点：GitHub 整点最忙，定时任务会被推迟，太忙时会被直接跳过。
 on:
   schedule:
-    - cron: "0 0,12 * * *"
+    - cron: "37 0,12 * * *"
   workflow_dispatch:
 
 permissions:

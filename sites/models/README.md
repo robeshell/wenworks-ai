@@ -76,7 +76,7 @@ npm run dev        # http://localhost:3000/models/
 都在仓库根目录的 `.github/workflows/` 里：
 
 - `deploy.yml`：合并到 `main` 后构建整个站并发布；数据刷新完成后也会跑一次。
-- `refresh-models.yml`：每天 UTC 00:00 和 12:00 运行 `npm run fetch`，把 `data/` 和 `public/logos/` 的变化提交到 `main`。需要仓库 Secret `AA_API_KEY`。
+- `refresh-models.yml`：每天 UTC 00:37 和 12:37 运行 `npm run fetch`，把 `data/` 和 `public/logos/` 的变化提交到 `main`。需要仓库 Secret `AA_API_KEY`。
 
 Artificial Analysis 的免费 API 每天只有 100 次请求，定时任务已经在用这个额度，所以不要调高频率，也不要在本地或 CI 里额外跑 `npm run fetch`。
 
