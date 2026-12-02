@@ -1,6 +1,6 @@
-大模型梯队榜更新（12月1日）
+大模型梯队榜更新（12月2日）
 
-第一梯队：Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Neon、Gemini 4 Carbon
-新上榜：Step 5（第五梯队）
+第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra
+降档：Gemini 4 Carbon 第一梯队→第二梯队、Claude Fable 5.1 第三梯队→第四梯队、Muse Wonder Full 第三梯队→第四梯队、Step 5 第五梯队→其他
 
 数据：Artificial Analysis Intelligence Index
