@@ -1,0 +1,92 @@
+{
+  "number": 2,
+  "week": {
+    "start": "2026-11-22T16:00:00.000Z",
+    "end": "2026-11-29T16:00:00.000Z",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-29",
+    "isoWeek": "2026-W48",
+    "label": "2026 年 11 月 23 日 – 11 月 29 日"
+  },
+  "generatedAt": "2026-12-03T02:06:40.133Z",
+  "models": {
+    "status": "ok",
+    "from": "2026-11-21T06:37:20.723Z",
+    "to": "2026-11-24T22:12:35.194Z",
+    "leader": {
+      "family": "Claude Fable 5.2",
+      "score": 64.8
+    },
+    "leaderChanged": false,
+    "previousLeader": {
+      "family": "Claude Fable 5.2",
+      "score": 64.6
+    },
+    "tier1": [
+      {
+        "family": "Claude Fable 5.2",
+        "score": 64.8
+      },
+      {
+        "family": "GPT-6.2 Astra",
+        "score": 62.2
+      },
+      {
+        "family": "Gemini 4 Neon",
+        "score": 61.5
+      },
+      {
+        "family": "Gemini 4 Carbon",
+        "score": 60.1
+      }
+    ],
+    "newEntries": [],
+    "promoted": [],
+    "demoted": [],
+    "popular": [
+      {
+        "rank": 1,
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek"
+      },
+      {
+        "rank": 2,
+        "name": "Hy4 flash",
+        "provider": "Tencent"
+      },
+      {
+        "rank": 3,
+        "name": "DeepSeek V4.1 Flash",
+        "provider": "DeepSeek"
+      },
+      {
+        "rank": 4,
+        "name": "GLM 5.3 Flash",
+        "provider": "Z.ai"
+      },
+      {
+        "rank": 5,
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic"
+      }
+    ]
+  },
+  "articles": {
+    "status": "ok",
+    "items": [
+      {
+        "src": "Anthropic 工程博客",
+        "title": "Migrating our Messages API to Rust",
+        "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+        "date": "2026-11-25"
+      }
+    ]
+  },
+  "tools": {
+    "status": "ok",
+    "baseline": false,
+    "total": 36,
+    "items": []
+  },
+  "publishedAt": "2026-12-03T02:06:40.133Z"
+}
