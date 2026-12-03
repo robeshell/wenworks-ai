@@ -1,5 +1,12 @@
 [
  {
+  "src": "Google 开发者博客",
+  "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+  "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+  "date": "2026-12-03",
+  "seen": "2026-12-03"
+ },
+ {
   "src": "Anthropic 工程博客",
   "title": "Migrating our Messages API to Rust",
   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
