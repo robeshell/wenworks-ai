@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:09:07.576Z",
+  "updatedAt": "2026-12-04T21:11:11.715Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -546,6 +546,20 @@
       "intelligenceIndex": 48,
       "isOpenWeights": false,
       "releaseDate": "2026-09-22",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "minimax-m4",
+      "modelId": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
+      "name": "MiniMax-M4",
+      "provider": "MiniMax",
+      "creatorLogo": "/img/logos/minimax.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.8,
+      "outputPerMillion": 3.1,
+      "intelligenceIndex": 47,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-03",
       "huggingFaceUrl": null
     },
     {
