@@ -1,6 +1,6 @@
 {
-  "from": "2026-12-01T01:47:02.246Z",
-  "to": "2026-12-02T09:46:42.041Z",
+  "from": "2026-12-02T09:46:42.041Z",
+  "to": "2026-12-04T01:11:49.550Z",
   "leader": {
     "family": "Claude Fable 5.2",
     "score": 65,
@@ -8,31 +8,6 @@
   },
   "newEntries": [],
   "promoted": [],
-  "demoted": [
-    {
-      "family": "Gemini 4 Carbon",
-      "from": "T1",
-      "to": "T2",
-      "score": 60
-    },
-    {
-      "family": "Claude Fable 5.1",
-      "from": "T3",
-      "to": "T4",
-      "score": 50
-    },
-    {
-      "family": "Muse Wonder Full",
-      "from": "T3",
-      "to": "T4",
-      "score": 50
-    },
-    {
-      "family": "Step 5",
-      "from": "T5",
-      "to": "rest",
-      "score": 40
-    }
-  ],
-  "summary": "大模型梯队榜更新（12月2日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n降档：Gemini 4 Carbon 第一梯队→第二梯队、Claude Fable 5.1 第三梯队→第四梯队、Muse Wonder Full 第三梯队→第四梯队、Step 5 第五梯队→其他\n\n数据：Artificial Analysis Intelligence Index"
+  "demoted": [],
+  "summary": "大模型梯队榜更新（12月4日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n本期梯队没有变化。\n\n数据：Artificial Analysis Intelligence Index"
 }

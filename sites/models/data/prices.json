@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:46:41.419Z",
+  "updatedAt": "2026-12-04T01:11:48.766Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -1389,6 +1389,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "tencent-hy4-flash",
+      "modelId": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
+      "name": "Tencent Hy4 Flash",
+      "provider": "Tencent",
+      "creatorLogo": "/img/logos/tencent.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.07,
+      "outputPerMillion": 0.28,
+      "intelligenceIndex": 24,
+      "isOpenWeights": null,
+      "releaseDate": "2026-11-16",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "agnes-2-5-pro-theta",
       "modelId": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
       "name": "Agnes 2.5 Pro Theta",
@@ -1792,6 +1806,20 @@
       "intelligenceIndex": 12,
       "isOpenWeights": true,
       "releaseDate": "2026-06-04",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "minicpm5-15b-a2-5b",
+      "modelId": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
+      "name": "MiniCPM5-15B-A2.5B",
+      "provider": "OpenBMB",
+      "creatorLogo": "",
+      "contextLength": null,
+      "inputPerMillion": 0,
+      "outputPerMillion": 0,
+      "intelligenceIndex": 11,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-03",
       "huggingFaceUrl": null
     },
     {
