@@ -1,13 +1,19 @@
 {
-  "from": "2026-12-02T09:46:42.041Z",
-  "to": "2026-12-04T01:11:49.550Z",
+  "from": "2026-12-04T01:11:49.550Z",
+  "to": "2026-12-04T08:09:08.419Z",
   "leader": {
     "family": "Claude Fable 5.2",
     "score": 65,
     "isNew": false
   },
-  "newEntries": [],
+  "newEntries": [
+    {
+      "family": "GLM-5.4",
+      "tier": "T5",
+      "score": 42
+    }
+  ],
   "promoted": [],
   "demoted": [],
-  "summary": "大模型梯队榜更新（12月4日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n本期梯队没有变化。\n\n数据：Artificial Analysis Intelligence Index"
+  "summary": "大模型梯队榜更新（12月4日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n新上榜：GLM-5.4（第五梯队）\n\n数据：Artificial Analysis Intelligence Index"
 }

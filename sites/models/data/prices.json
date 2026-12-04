@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:11:48.766Z",
+  "updatedAt": "2026-12-04T08:09:07.576Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -731,6 +731,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "glm-5-4",
+      "modelId": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+      "name": "GLM-5.4 (Max)",
+      "provider": "Z AI",
+      "creatorLogo": "/img/logos/zai.svg",
+      "contextLength": null,
+      "inputPerMillion": 1.4,
+      "outputPerMillion": 4.4,
+      "intelligenceIndex": 42,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-02",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "gemini-4-hydrogen-medium",
       "modelId": "f0537484-af30-4a8a-bf34-368c552e5cfd",
       "name": "Gemini 4 Hydrogen (Medium)",
@@ -1344,6 +1358,20 @@
       "intelligenceIndex": 26,
       "isOpenWeights": false,
       "releaseDate": "2026-09-28",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "modelId": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "provider": "Alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.06,
+      "outputPerMillion": 0.36,
+      "intelligenceIndex": 25,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
       "huggingFaceUrl": null
     },
     {
