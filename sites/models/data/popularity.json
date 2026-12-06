@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:08:11.520Z",
+  "updatedAt": "2026-12-06T20:55:38.982Z",
   "source": "OpenRouter",
   "window": "top-weekly",
   "items": [
@@ -65,8 +65,8 @@
       "provider": "Z.ai",
       "providerSlug": "z-ai",
       "contextLength": 1048576,
-      "inputPerMillion": 0.15,
-      "outputPerMillion": 0.5,
+      "inputPerMillion": 0.0356,
+      "outputPerMillion": 0.08149999999999999,
       "inputModalities": [
         "text",
         "image",
@@ -122,8 +122,8 @@
       "provider": "MiniMax",
       "providerSlug": "minimax",
       "contextLength": 1048576,
-      "inputPerMillion": 0.15,
-      "outputPerMillion": 0.6,
+      "inputPerMillion": 0.075,
+      "outputPerMillion": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -248,6 +248,23 @@
     },
     {
       "rank": 14,
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "canonicalSlug": "baidu/ernie-5.5-flash-preview-20261110",
+      "name": "ERNIE-5.5-Flash-Preview (free)",
+      "provider": "Baidu",
+      "providerSlug": "baidu",
+      "contextLength": 1024000,
+      "inputPerMillion": 0,
+      "outputPerMillion": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 15,
       "id": "anthropic/claude-sonnet-5.5",
       "canonicalSlug": "anthropic/claude-sonnet-5.5-20260928",
       "name": "Claude Sonnet 5.5",
@@ -260,23 +277,6 @@
         "text",
         "image",
         "file"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 15,
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "canonicalSlug": "baidu/ernie-5.5-flash-preview-20261110",
-      "name": "ERNIE-5.5-Flash-Preview (free)",
-      "provider": "Baidu",
-      "providerSlug": "baidu",
-      "contextLength": 1024000,
-      "inputPerMillion": 0,
-      "outputPerMillion": 0,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -395,6 +395,23 @@
     },
     {
       "rank": 22,
+      "id": "deepseek/deepseek-v4-flash",
+      "canonicalSlug": "deepseek/deepseek-v4-flash-20260423",
+      "name": "DeepSeek V4 Flash 0423",
+      "provider": "DeepSeek",
+      "providerSlug": "deepseek",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.09,
+      "outputPerMillion": 0.18,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 23,
       "id": "openai/gpt-5.6-luna",
       "canonicalSlug": "openai/gpt-5.6-luna-20260709",
       "name": "GPT-5.6 Luna",
@@ -406,23 +423,6 @@
       "inputModalities": [
         "file",
         "image",
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 23,
-      "id": "deepseek/deepseek-v4-flash",
-      "canonicalSlug": "deepseek/deepseek-v4-flash-20260423",
-      "name": "DeepSeek V4 Flash 0423",
-      "provider": "DeepSeek",
-      "providerSlug": "deepseek",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.09,
-      "outputPerMillion": 0.18,
-      "inputModalities": [
         "text"
       ],
       "outputModalities": [
@@ -564,6 +564,23 @@
     },
     {
       "rank": 31,
+      "id": "upstage/solar-mini-4-5",
+      "canonicalSlug": "upstage/solar-mini-4-5-20261125",
+      "name": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "providerSlug": "upstage",
+      "contextLength": 524288,
+      "inputPerMillion": 0.01,
+      "outputPerMillion": 0.04,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 32,
       "id": "openai/gpt-6.2-astra",
       "canonicalSlug": "openai/gpt-6.2-astra-20261117",
       "name": "GPT-6.2 Astra",
@@ -582,7 +599,7 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "qwen/qwen3.8-flash",
       "canonicalSlug": "qwen/qwen3.8-flash-20260826",
       "name": "Qwen3.8 Flash",
@@ -595,23 +612,6 @@
         "text",
         "image",
         "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 33,
-      "id": "upstage/solar-mini-4-5",
-      "canonicalSlug": "upstage/solar-mini-4-5-20261125",
-      "name": "Solar Mini 4.5",
-      "provider": "Upstage",
-      "providerSlug": "upstage",
-      "contextLength": 524288,
-      "inputPerMillion": 0.01,
-      "outputPerMillion": 0.04,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -656,6 +656,25 @@
     },
     {
       "rank": 36,
+      "id": "z-ai/glm-5.4",
+      "canonicalSlug": "z-ai/glm-5.4-20261202",
+      "name": "GLM 5.4",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
+      "contextLength": 1048576,
+      "inputPerMillion": 1.4,
+      "outputPerMillion": 4.4,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 37,
       "id": "moonshotai/kimi-k3",
       "canonicalSlug": "moonshotai/kimi-k3-20260715",
       "name": "Kimi K3",
@@ -674,7 +693,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": "google/gemini-4-carbon",
       "canonicalSlug": "google/gemini-4-carbon-20261110",
       "name": "Gemini 4 Carbon",
@@ -688,25 +707,6 @@
         "file",
         "image",
         "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 38,
-      "id": "z-ai/glm-5.4",
-      "canonicalSlug": "z-ai/glm-5.4-20261202",
-      "name": "GLM 5.4",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 1.4,
-      "outputPerMillion": 4.4,
-      "inputModalities": [
-        "text",
-        "image",
         "video"
       ],
       "outputModalities": [
@@ -928,20 +928,16 @@
     },
     {
       "rank": 50,
-      "id": "google/gemini-4-argon",
-      "canonicalSlug": "google/gemini-4-argon-20261013",
-      "name": "Gemini 4 Argon",
-      "provider": "Google",
-      "providerSlug": "google",
-      "contextLength": 1048576,
-      "inputPerMillion": 4,
-      "outputPerMillion": 20,
+      "id": "upstage/solar-pro4",
+      "canonicalSlug": "upstage/solar-pro4-20260810",
+      "name": "Solar Pro 4",
+      "provider": "Upstage",
+      "providerSlug": "upstage",
+      "contextLength": 524288,
+      "inputPerMillion": 0.15,
+      "outputPerMillion": 0.6,
       "inputModalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
+        "text"
       ],
       "outputModalities": [
         "text"
