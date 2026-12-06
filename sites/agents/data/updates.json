@@ -1,5 +1,103 @@
 [
  {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Antigravity extensions",
+  "url": "https://antigravity.google/docs/ide/extensions"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Quickstart",
+  "url": "https://antigravity.google/docs/sdk/quickstart"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Authentication",
+  "url": "https://antigravity.google/docs/sdk/authentication"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Models and configuration",
+  "url": "https://antigravity.google/docs/sdk/models"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Personas and instructions",
+  "url": "https://antigravity.google/docs/sdk/personas"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Streaming and multimodal",
+  "url": "https://antigravity.google/docs/sdk/streaming"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Sessions and context",
+  "url": "https://antigravity.google/docs/sdk/sessions"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Workflows",
+  "url": "https://antigravity.google/docs/sdk/workflows"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Lifecycle hooks and triggers",
+  "url": "https://antigravity.google/docs/sdk/lifecycle"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Policies and sandboxing",
+  "url": "https://antigravity.google/docs/sdk/policies"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Observability, evals, and errors",
+  "url": "https://antigravity.google/docs/sdk/observability"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "API reference",
+  "url": "https://antigravity.google/docs/sdk/reference"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Examples",
+  "url": "https://antigravity.google/docs/sdk/examples"
+ },
+ {
+  "date": "2026-12-06",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Pay as you go",
+  "url": "https://antigravity.google/docs/pay-as-you-go"
+ },
+ {
   "date": "2026-12-02",
   "agent": "Claude Code",
   "type": "removed",
