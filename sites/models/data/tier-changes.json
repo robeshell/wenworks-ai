@@ -1,19 +1,13 @@
 {
-  "from": "2026-12-04T08:09:08.419Z",
-  "to": "2026-12-04T21:11:12.143Z",
+  "from": "2026-12-04T21:11:12.143Z",
+  "to": "2026-12-06T08:08:10.835Z",
   "leader": {
     "family": "Claude Fable 5.2",
     "score": 65,
     "isNew": false
   },
-  "newEntries": [
-    {
-      "family": "MiniMax-M4",
-      "tier": "T4",
-      "score": 47
-    }
-  ],
+  "newEntries": [],
   "promoted": [],
   "demoted": [],
-  "summary": "大模型梯队榜更新（12月5日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n新上榜：MiniMax-M4（第四梯队）\n\n数据：Artificial Analysis Intelligence Index"
+  "summary": "大模型梯队榜更新（12月6日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n本期梯队没有变化。\n\n数据：Artificial Analysis Intelligence Index"
 }
