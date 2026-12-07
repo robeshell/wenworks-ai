@@ -1,0 +1,118 @@
+{
+  "number": 3,
+  "week": {
+    "start": "2026-11-29T16:00:00.000Z",
+    "end": "2026-12-06T16:00:00.000Z",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-06",
+    "isoWeek": "2026-W49",
+    "label": "2026 年 11 月 30 日 – 12 月 6 日"
+  },
+  "generatedAt": "2026-12-07T08:33:20.470Z",
+  "models": {
+    "status": "ok",
+    "from": "2026-11-24T22:12:35.194Z",
+    "to": "2026-12-06T08:08:10.835Z",
+    "leader": {
+      "family": "Claude Fable 5.2",
+      "score": 65
+    },
+    "leaderChanged": false,
+    "previousLeader": {
+      "family": "Claude Fable 5.2",
+      "score": 64.8
+    },
+    "tier1": [
+      {
+        "family": "Claude Fable 5.2",
+        "score": 65
+      },
+      {
+        "family": "Gemini 4 Neon",
+        "score": 62
+      },
+      {
+        "family": "GPT-6.2 Astra",
+        "score": 62
+      }
+    ],
+    "newEntries": [
+      {
+        "family": "MiniMax-M4",
+        "tier": "T4",
+        "score": 47
+      },
+      {
+        "family": "GLM-5.4",
+        "tier": "T5",
+        "score": 42
+      }
+    ],
+    "promoted": [],
+    "demoted": [
+      {
+        "family": "Gemini 4 Carbon",
+        "from": "T1",
+        "to": "T2",
+        "score": 60
+      },
+      {
+        "family": "Claude Fable 5.1",
+        "from": "T3",
+        "to": "T4",
+        "score": 50
+      },
+      {
+        "family": "Muse Wonder Full",
+        "from": "T3",
+        "to": "T4",
+        "score": 50
+      }
+    ],
+    "popular": [
+      {
+        "rank": 1,
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek"
+      },
+      {
+        "rank": 2,
+        "name": "Hy4 flash",
+        "provider": "Tencent"
+      },
+      {
+        "rank": 3,
+        "name": "DeepSeek V4.1 Flash",
+        "provider": "DeepSeek"
+      },
+      {
+        "rank": 4,
+        "name": "GLM 5.3 Flash",
+        "provider": "Z.ai"
+      },
+      {
+        "rank": 5,
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic"
+      }
+    ]
+  },
+  "articles": {
+    "status": "ok",
+    "items": [
+      {
+        "src": "Google 开发者博客",
+        "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+        "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  "tools": {
+    "status": "ok",
+    "baseline": false,
+    "total": 36,
+    "items": []
+  },
+  "publishedAt": "2026-12-07T08:33:20.470Z"
+}
