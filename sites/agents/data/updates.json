@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-07",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Fork conversations",
+  "url": "https://antigravity.google/docs/fork"
+ },
+ {
   "date": "2026-12-06",
   "agent": "Antigravity CLI",
   "type": "renamed",
