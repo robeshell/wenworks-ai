@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-08",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Doc Markdown",
+  "url": "https://antigravity.google/docs/getting-started"
+ },
+ {
+  "date": "2026-12-08",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Commands and keyboard shortcuts cheat sheet",
+  "url": "https://antigravity.google/docs/cheatsheet"
+ },
+ {
+  "date": "2026-12-08",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Build a live bouncing-ball odds game",
+  "url": "https://antigravity.google/docs/learn/build-live-bouncing-ball-odds-game"
+ },
+ {
   "date": "2026-12-07",
   "agent": "Antigravity CLI",
   "type": "added",
