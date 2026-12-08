@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:54:28.845Z",
+  "updatedAt": "2026-12-08T02:33:46.650Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -551,7 +551,7 @@
     {
       "id": "minimax-m4",
       "modelId": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
-      "name": "MiniMax-M4",
+      "name": "MiniMax-M4 (Max)",
       "provider": "MiniMax",
       "creatorLogo": "/img/logos/minimax.svg",
       "contextLength": null,
@@ -913,6 +913,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "glm-5-4-high",
+      "modelId": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
+      "name": "GLM-5.4 (High)",
+      "provider": "Z AI",
+      "creatorLogo": "/img/logos/zai.svg",
+      "contextLength": null,
+      "inputPerMillion": 1.4,
+      "outputPerMillion": 4.4,
+      "intelligenceIndex": 36,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-02",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "claude-haiku-5-5-xhigh",
       "modelId": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
       "name": "Claude Haiku 5.5 (Xhigh)",
@@ -1025,6 +1039,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "ling-3-2-flash",
+      "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "name": "Ling 3.2 Flash",
+      "provider": "InclusionAI",
+      "creatorLogo": "/img/logos/inclusionai.jpg",
+      "contextLength": null,
+      "inputPerMillion": 0.075,
+      "outputPerMillion": 0.22,
+      "intelligenceIndex": 33,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-05",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "deepseek-v4-1-flash-1017",
       "modelId": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
       "name": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -1106,6 +1134,20 @@
       "intelligenceIndex": 31,
       "isOpenWeights": false,
       "releaseDate": "2026-09-02",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "glm-5-4-low",
+      "modelId": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
+      "name": "GLM-5.4 (Low)",
+      "provider": "Z AI",
+      "creatorLogo": "/img/logos/zai.svg",
+      "contextLength": null,
+      "inputPerMillion": 1.4,
+      "outputPerMillion": 4.4,
+      "intelligenceIndex": 31,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-02",
       "huggingFaceUrl": null
     },
     {
