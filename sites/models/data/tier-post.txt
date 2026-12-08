@@ -1,6 +1,6 @@
-大模型梯队榜更新（12月6日）
+大模型梯队榜更新（12月9日）
 
 第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra
-本期梯队没有变化。
+新上榜：Muse Ember 1.1（第五梯队）
 
 数据：Artificial Analysis Intelligence Index
