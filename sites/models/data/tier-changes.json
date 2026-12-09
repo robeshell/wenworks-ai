@@ -1,19 +1,13 @@
 {
-  "from": "2026-12-06T08:08:10.835Z",
-  "to": "2026-12-08T23:46:16.758Z",
+  "from": "2026-12-08T23:46:16.758Z",
+  "to": "2026-12-09T11:58:03.973Z",
   "leader": {
     "family": "Claude Fable 5.2",
     "score": 65,
     "isNew": false
   },
-  "newEntries": [
-    {
-      "family": "Muse Ember 1.1",
-      "tier": "T5",
-      "score": 41
-    }
-  ],
+  "newEntries": [],
   "promoted": [],
   "demoted": [],
-  "summary": "大模型梯队榜更新（12月9日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n新上榜：Muse Ember 1.1（第五梯队）\n\n数据：Artificial Analysis Intelligence Index"
+  "summary": "大模型梯队榜更新（12月9日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n本期梯队没有变化。\n\n数据：Artificial Analysis Intelligence Index"
 }

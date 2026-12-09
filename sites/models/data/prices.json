@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:46:16.010Z",
+  "updatedAt": "2026-12-09T11:58:03.168Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -1498,6 +1498,20 @@
       "intelligenceIndex": 24,
       "isOpenWeights": null,
       "releaseDate": "2026-11-16",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "solar-mini-4-5",
+      "modelId": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
+      "name": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "creatorLogo": "/img/logos/upstage.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.1,
+      "outputPerMillion": 0.4,
+      "intelligenceIndex": 24,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-08",
       "huggingFaceUrl": null
     },
     {
