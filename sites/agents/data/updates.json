@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-09",
+  "agent": "Codex",
+  "type": "added",
+  "title": "Advanced deployments",
+  "url": "https://learn.chatgpt.com/docs/enterprise/self-managed-overview"
+ },
+ {
   "date": "2026-12-08",
   "agent": "Antigravity CLI",
   "type": "renamed",
