@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:58:03.168Z",
+  "updatedAt": "2026-12-10T03:36:35.171Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -745,6 +745,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "minimax-m4-xhigh",
+      "modelId": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+      "name": "MiniMax-M4 (Xhigh)",
+      "provider": "MiniMax",
+      "creatorLogo": "/img/logos/minimax.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.8,
+      "outputPerMillion": 3.1,
+      "intelligenceIndex": 42,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-03",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "glm-5-4",
       "modelId": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
       "name": "GLM-5.4 (Max)",
@@ -770,6 +784,20 @@
       "intelligenceIndex": 41,
       "isOpenWeights": null,
       "releaseDate": "2026-12-08",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "minimax-m4-medium",
+      "modelId": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+      "name": "MiniMax-M4 (Medium)",
+      "provider": "MiniMax",
+      "creatorLogo": "/img/logos/minimax.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.8,
+      "outputPerMillion": 3.1,
+      "intelligenceIndex": 41,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-03",
       "huggingFaceUrl": null
     },
     {
@@ -826,6 +854,34 @@
       "intelligenceIndex": 41,
       "isOpenWeights": null,
       "releaseDate": "2026-10-12",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "minimax-m4-high",
+      "modelId": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+      "name": "MiniMax-M4 (High)",
+      "provider": "MiniMax",
+      "creatorLogo": "/img/logos/minimax.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.8,
+      "outputPerMillion": 3.1,
+      "intelligenceIndex": 40,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-03",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "minimax-m4-low",
+      "modelId": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+      "name": "MiniMax-M4 (Low)",
+      "provider": "MiniMax",
+      "creatorLogo": "/img/logos/minimax.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.8,
+      "outputPerMillion": 3.1,
+      "intelligenceIndex": 40,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-03",
       "huggingFaceUrl": null
     },
     {
