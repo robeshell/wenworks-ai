@@ -1,5 +1,75 @@
 [
  {
+  "date": "2026-12-10",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "使用 VS Code 扩展",
+  "url": "https://code.claude.com/docs/zh-CN/vs-code-guide"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "VS Code 扩展设置和快捷键",
+  "url": "https://code.claude.com/docs/zh-CN/vs-code-settings"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "VS Code 扩展故障排除",
+  "url": "https://code.claude.com/docs/zh-CN/vs-code-troubleshooting"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Codex",
+  "type": "added",
+  "title": "Set up a dev box",
+  "url": "https://learn.chatgpt.com/docs/environments/dev-box"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Choosing a surface",
+  "url": "https://antigravity.google/docs/learn/choosing-a-surface"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Extending Antigravity",
+  "url": "https://antigravity.google/docs/learn/extending-antigravity"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Choosing an agent pattern",
+  "url": "https://antigravity.google/docs/learn/choosing-an-agent-pattern"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Working remotely",
+  "url": "https://antigravity.google/docs/learn/working-remotely"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Permissions and unattended runs",
+  "url": "https://antigravity.google/docs/learn/permissions-and-unattended-runs"
+ },
+ {
+  "date": "2026-12-10",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Build a 3D pop-out poster studio",
+  "url": "https://antigravity.google/docs/learn/build-3d-pop-out-poster-studio"
+ },
+ {
   "date": "2026-12-09",
   "agent": "Codex",
   "type": "added",
