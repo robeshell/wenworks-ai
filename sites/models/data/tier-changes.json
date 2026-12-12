@@ -1,13 +1,24 @@
 {
-  "from": "2026-12-08T23:46:16.758Z",
-  "to": "2026-12-09T11:58:03.973Z",
+  "from": "2026-12-09T11:58:03.973Z",
+  "to": "2026-12-12T06:08:20.674Z",
   "leader": {
     "family": "Claude Fable 5.2",
     "score": 65,
     "isNew": false
   },
-  "newEntries": [],
+  "newEntries": [
+    {
+      "family": "GPT-6.3 Astra",
+      "tier": "T1",
+      "score": 64
+    },
+    {
+      "family": "GPT-6.3 Astra (Persistent)",
+      "tier": "T1",
+      "score": 63
+    }
+  ],
   "promoted": [],
   "demoted": [],
-  "summary": "大模型梯队榜更新（12月9日）\n\n第一梯队：Claude Fable 5.2、Gemini 4 Neon、GPT-6.2 Astra\n本期梯队没有变化。\n\n数据：Artificial Analysis Intelligence Index"
+  "summary": "大模型梯队榜更新（12月12日）\n\n第一梯队：Claude Fable 5.2、GPT-6.3 Astra、GPT-6.3 Astra (Persistent)、Gemini 4 Neon、GPT-6.2 Astra\n新上榜：GPT-6.3 Astra（第一梯队）、GPT-6.3 Astra (Persistent)（第一梯队）\n\n数据：Artificial Analysis Intelligence Index"
 }

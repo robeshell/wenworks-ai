@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:09:29.228Z",
+  "updatedAt": "2026-12-12T06:08:20.674Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -26,6 +26,72 @@
     },
     {
       "rank": 2,
+      "modelId": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "name": "GPT-6.3 Astra (Max)",
+      "shortName": "GPT-6.3 Astra (Max)",
+      "creator": "OpenAI",
+      "creatorSlug": "openai",
+      "creatorLogo": "/img/logos/openai.svg",
+      "intelligenceIndex": 64,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gpt-6-3-astra",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 3,
+      "modelId": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "shortName": "GPT-6.3 Astra (Persistent)",
+      "creator": "OpenAI",
+      "creatorSlug": "openai",
+      "creatorLogo": "/img/logos/openai.svg",
+      "intelligenceIndex": 63,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gpt-6-3-astra-persistent",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 4,
+      "modelId": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "shortName": "GPT-6.3 Astra (Xhigh)",
+      "creator": "OpenAI",
+      "creatorSlug": "openai",
+      "creatorLogo": "/img/logos/openai.svg",
+      "intelligenceIndex": 62,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gpt-6-3-astra-xhigh",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 5,
       "modelId": "592572d5-f789-4106-abbc-fadf2206d10b",
       "name": "GPT-6.2 Astra (Xhigh)",
       "shortName": "GPT-6.2 Astra (Xhigh)",
@@ -47,7 +113,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 3,
+      "rank": 6,
       "modelId": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
       "name": "GPT-6.2 Astra (Max)",
       "shortName": "GPT-6.2 Astra (Max)",
@@ -69,7 +135,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 4,
+      "rank": 7,
       "modelId": "76942526-cc96-46b0-bc27-29561c53ed70",
       "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
       "shortName": "Claude Fable 5.2 (Xhigh, Default Fallback)",
@@ -91,7 +157,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 5,
+      "rank": 8,
       "modelId": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
       "name": "Gemini 4 Neon (Xhigh)",
       "shortName": "Gemini 4 Neon (Xhigh)",
@@ -113,7 +179,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 6,
+      "rank": 9,
       "modelId": "fdc1913b-9497-45ef-83f7-17dae756f37e",
       "name": "Claude Fable 5.2 (High, Default Fallback)",
       "shortName": "Claude Fable 5.2 (High, Default Fallback)",
@@ -135,7 +201,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 7,
+      "rank": 10,
+      "modelId": "76111b32-7646-4ecc-8b47-441b4cac4103",
+      "name": "GPT-6.3 Astra (High)",
+      "shortName": "GPT-6.3 Astra (High)",
+      "creator": "OpenAI",
+      "creatorSlug": "openai",
+      "creatorLogo": "/img/logos/openai.svg",
+      "intelligenceIndex": 61,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gpt-6-3-astra-high",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 11,
       "modelId": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
       "name": "Gemini 4 Carbon (High)",
       "shortName": "Gemini 4 Carbon (High)",
@@ -157,7 +245,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 8,
+      "rank": 12,
       "modelId": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
       "name": "Gemini 4 Neon (High)",
       "shortName": "Gemini 4 Neon (High)",
@@ -179,7 +267,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 9,
+      "rank": 13,
       "modelId": "fe959a7a-944c-4ba8-8e41-349712599b39",
       "name": "GPT-6.2 Astra (High)",
       "shortName": "GPT-6.2 Astra (High)",
@@ -201,7 +289,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 10,
+      "rank": 14,
       "modelId": "2f3c4dc9-a450-4303-8697-0237257cf08f",
       "name": "Claude Opus 5.5 (Max, Default Fallback)",
       "shortName": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -223,7 +311,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 11,
+      "rank": 15,
       "modelId": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
       "name": "Gemini 4 Carbon (Medium)",
       "shortName": "Gemini 4 Carbon (Medium)",
@@ -245,7 +333,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 12,
+      "rank": 16,
       "modelId": "df5bf99d-d228-4715-b41b-19ca86118777",
       "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
       "shortName": "Claude Opus 5.5 (Xhigh, Default Fallback)",
@@ -267,7 +355,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 13,
+      "rank": 17,
       "modelId": "2f339a97-9a0d-499a-9cb5-e0db665bfa25",
       "name": "GPT-6 Astra (Max)",
       "shortName": "GPT-6 Astra (Max)",
@@ -289,7 +377,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 14,
+      "rank": 18,
+      "modelId": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+      "name": "GPT-6.3 Astra (Medium)",
+      "shortName": "GPT-6.3 Astra (Medium)",
+      "creator": "OpenAI",
+      "creatorSlug": "openai",
+      "creatorLogo": "/img/logos/openai.svg",
+      "intelligenceIndex": 57,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gpt-6-3-astra-medium",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 19,
       "modelId": "8cec011f-c959-4726-8668-2ee2409a6bca",
       "name": "GPT-6.2 Astra (Medium)",
       "shortName": "GPT-6.2 Astra (Medium)",
@@ -311,7 +421,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 15,
+      "rank": 20,
       "modelId": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
       "name": "GPT-6.2 Sol (Max)",
       "shortName": "GPT-6.2 Sol (Max)",
@@ -333,7 +443,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 16,
+      "rank": 21,
       "modelId": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
       "name": "Claude Fable 5.2 (Medium, Default Fallback)",
       "shortName": "Claude Fable 5.2 (Medium, Default Fallback)",
@@ -355,7 +465,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 17,
+      "rank": 22,
       "modelId": "27c326a6-ec9b-415f-a29e-b1f4927484dc",
       "name": "GPT-6.2 Sol (Xhigh)",
       "shortName": "GPT-6.2 Sol (Xhigh)",
@@ -377,7 +487,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 18,
+      "rank": 23,
       "modelId": "1f541ef3-913f-4eb2-9d07-0e93c7a9a5e3",
       "name": "GPT-6 Astra (Xhigh)",
       "shortName": "GPT-6 Astra (Xhigh)",
@@ -399,7 +509,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 19,
+      "rank": 24,
       "modelId": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
       "name": "Gemini 4 Neon (Medium)",
       "shortName": "Gemini 4 Neon (Medium)",
@@ -421,7 +531,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 20,
+      "rank": 25,
       "modelId": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
       "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
       "shortName": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -443,7 +553,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 21,
+      "rank": 26,
       "modelId": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
       "name": "GPT-6.1 Sol (Max)",
       "shortName": "GPT-6.1 Sol (Max)",
@@ -465,7 +575,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 22,
+      "rank": 27,
       "modelId": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
       "name": "GPT-6.2 Sol (High)",
       "shortName": "GPT-6.2 Sol (High)",
@@ -487,7 +597,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 23,
+      "rank": 28,
       "modelId": "e05a4828-0536-4876-870d-a235023f992b",
       "name": "GPT-6 Astra (High)",
       "shortName": "GPT-6 Astra (High)",
@@ -509,7 +619,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 24,
+      "rank": 29,
       "modelId": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
       "name": "Gemini 4 Carbon (Low)",
       "shortName": "Gemini 4 Carbon (Low)",
@@ -531,7 +641,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 25,
+      "rank": 30,
       "modelId": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
       "name": "Claude Fable 5.2 (Low, Default Fallback)",
       "shortName": "Claude Fable 5.2 (Low, Default Fallback)",
@@ -553,7 +663,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 26,
+      "rank": 31,
       "modelId": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
       "name": "Gemini 4 Hydrogen (Xhigh)",
       "shortName": "Gemini 4 Hydrogen (Xhigh)",
@@ -575,7 +685,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 27,
+      "rank": 32,
       "modelId": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
       "name": "GPT-6.1 Sol (Xhigh)",
       "shortName": "GPT-6.1 Sol (Xhigh)",
@@ -597,7 +707,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 28,
+      "rank": 33,
       "modelId": "82b37079-56d9-4451-8a1a-22b0a921f4f8",
       "name": "GPT-6.2 Sol (Medium)",
       "shortName": "GPT-6.2 Sol (Medium)",
@@ -619,7 +729,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 29,
+      "rank": 34,
       "modelId": "e97a4ef5-e817-480e-9595-12f81dc4974f",
       "name": "GPT-6 Astra (Medium)",
       "shortName": "GPT-6 Astra (Medium)",
@@ -641,7 +751,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 30,
+      "rank": 35,
       "modelId": "f314eade-2232-44bf-a3ab-9b326bc67de6",
       "name": "Claude Opus 5.5 (High, Default Fallback)",
       "shortName": "Claude Opus 5.5 (High, Default Fallback)",
@@ -663,7 +773,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 31,
+      "rank": 36,
       "modelId": "b0c462cf-f2d0-4126-9434-28db9502219f",
       "name": "GPT-6.1 Terra (Max)",
       "shortName": "GPT-6.1 Terra (Max)",
@@ -685,7 +795,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 32,
+      "rank": 37,
       "modelId": "d366dfa1-d940-4788-aa73-d298c45699b3",
       "name": "Gemini 4 Argon (High)",
       "shortName": "Gemini 4 Argon (High)",
@@ -707,7 +817,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 33,
+      "rank": 38,
       "modelId": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
       "name": "Gemini 4 Hydrogen (High)",
       "shortName": "Gemini 4 Hydrogen (High)",
@@ -729,7 +839,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 34,
+      "rank": 39,
       "modelId": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
       "name": "GPT-6.1 Sol (High)",
       "shortName": "GPT-6.1 Sol (High)",
@@ -751,7 +861,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 35,
+      "rank": 40,
       "modelId": "975aeaef-50bd-4a65-9c73-f1015adcd4d4",
       "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
       "shortName": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
@@ -773,7 +883,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 36,
+      "rank": 41,
       "modelId": "9b166bf3-42db-4f63-8338-1c4a1244ffe8",
       "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
       "shortName": "Claude Fable 5.1 (Xhigh, Default Fallback)",
@@ -795,7 +905,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 37,
+      "rank": 42,
       "modelId": "e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2",
       "name": "Muse Wonder Full (Max)",
       "shortName": "Muse Wonder Full (Max)",
@@ -817,7 +927,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 38,
+      "rank": 43,
       "modelId": "3e87c73e-a257-495e-9730-367a66229811",
       "name": "Claude Fable 5.1 (Max, Default Fallback)",
       "shortName": "Claude Fable 5.1 (Max, Default Fallback)",
@@ -839,7 +949,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 39,
+      "rank": 44,
       "modelId": "48e6f735-f2bc-418f-b99f-3dc5a0ddda77",
       "name": "Gemini 4 Argon (Medium)",
       "shortName": "Gemini 4 Argon (Medium)",
@@ -861,7 +971,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 40,
+      "rank": 45,
       "modelId": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
       "name": "Claude Opus 5.5 (Medium, Default Fallback)",
       "shortName": "Claude Opus 5.5 (Medium, Default Fallback)",
@@ -883,7 +993,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 41,
+      "rank": 46,
       "modelId": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
       "name": "MiniMax-M4 (Max)",
       "shortName": "MiniMax-M4 (Max)",
@@ -905,7 +1015,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 42,
+      "rank": 47,
       "modelId": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
       "name": "Kimi K3.1 Pro",
       "shortName": "Kimi K3.1 Pro",
@@ -927,7 +1037,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 43,
+      "rank": 48,
       "modelId": "9d7d72cd-d95d-45a0-b109-4ad292c9aabd",
       "name": "Claude Fable 5.1 (High, Default Fallback)",
       "shortName": "Claude Fable 5.1 (High, Default Fallback)",
@@ -949,7 +1059,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 44,
+      "rank": 49,
       "modelId": "a2e51d62-ea4e-4f15-8be0-be9dc1fb489d",
       "name": "GPT-6.1 Sol (Medium)",
       "shortName": "GPT-6.1 Sol (Medium)",
@@ -971,7 +1081,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 45,
+      "rank": 50,
       "modelId": "cc93ecfd-845e-455d-9642-6799d7133b7e",
       "name": "GPT-6.2 Astra (Low)",
       "shortName": "GPT-6.2 Astra (Low)",
@@ -993,7 +1103,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 46,
+      "rank": 51,
       "modelId": "e8d443ba-8aca-4830-a186-ae869bb9c6fe",
       "name": "GPT-6.1 Terra (Xhigh)",
       "shortName": "GPT-6.1 Terra (Xhigh)",
@@ -1015,7 +1125,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 47,
+      "rank": 52,
       "modelId": "09fea5f5-7217-452d-b693-fcca01e07bdf",
       "name": "Gemini 4 Neon (Low)",
       "shortName": "Gemini 4 Neon (Low)",
@@ -1037,7 +1147,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 48,
+      "rank": 53,
       "modelId": "b8fc61f7-5e9a-49e6-8547-6ac56db24627",
       "name": "Claude Opus 5 (Max)",
       "shortName": "Claude Opus 5 (Max)",
@@ -1059,7 +1169,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 49,
+      "rank": 54,
       "modelId": "c50ea08c-88c0-4eb7-85b8-27f2bbf6d527",
       "name": "GPT-6 Sol (Max)",
       "shortName": "GPT-6 Sol (Max)",
@@ -1081,7 +1191,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 50,
+      "rank": 55,
       "modelId": "ff2f3f3d-783f-4e27-8a39-47237501a313",
       "name": "Muse Wonder (Max)",
       "shortName": "Muse Wonder (Max)",
@@ -1103,7 +1213,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 51,
+      "rank": 56,
+      "modelId": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+      "name": "GPT-6.3 Astra (Low)",
+      "shortName": "GPT-6.3 Astra (Low)",
+      "creator": "OpenAI",
+      "creatorSlug": "openai",
+      "creatorLogo": "/img/logos/openai.svg",
+      "intelligenceIndex": 43,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gpt-6-3-astra-low",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 57,
       "modelId": "3b7de71c-e034-4591-8ca6-6b6be2fa471f",
       "name": "Claude Fable 5.1 (Medium, Default Fallback)",
       "shortName": "Claude Fable 5.1 (Medium, Default Fallback)",
@@ -1125,7 +1257,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 52,
+      "rank": 58,
       "modelId": "a3f8100d-e38f-408b-b0fa-0085dae18dc1",
       "name": "GPT-6 Astra (Low)",
       "shortName": "GPT-6 Astra (Low)",
@@ -1147,7 +1279,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 53,
+      "rank": 59,
       "modelId": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
       "name": "GPT-6.1 Terra (High)",
       "shortName": "GPT-6.1 Terra (High)",
@@ -1169,7 +1301,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 54,
+      "rank": 60,
       "modelId": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
       "name": "Qwen4 Max",
       "shortName": "Qwen4 Max",
@@ -1191,7 +1323,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 55,
+      "rank": 61,
       "modelId": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
       "name": "MiniMax-M4 (Xhigh)",
       "shortName": "MiniMax-M4 (Xhigh)",
@@ -1213,7 +1345,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 56,
+      "rank": 62,
       "modelId": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
       "name": "GLM-5.4 (Max)",
       "shortName": "GLM-5.4 (Max)",
@@ -1235,7 +1367,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 57,
+      "rank": 63,
       "modelId": "268525e2-f873-4178-bc07-e6a0ee1f002d",
       "name": "Claude Sonnet 5.5 (High, Default Fallback)",
       "shortName": "Claude Sonnet 5.5 (High, Default Fallback)",
@@ -1257,7 +1389,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 58,
+      "rank": 64,
       "modelId": "38a98e3d-779b-49ec-b005-230a3a72088a",
       "name": "Muse Wonder (High)",
       "shortName": "Muse Wonder (High)",
@@ -1279,7 +1411,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 59,
+      "rank": 65,
       "modelId": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
       "name": "MiniMax-M4 (Medium)",
       "shortName": "MiniMax-M4 (Medium)",
@@ -1301,7 +1433,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 60,
+      "rank": 66,
       "modelId": "77d3633a-0341-4326-965b-6dd3fc23cb55",
       "name": "Muse Ember 1.1 (Max)",
       "shortName": "Muse Ember 1.1 (Max)",
@@ -1323,7 +1455,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 61,
+      "rank": 67,
       "modelId": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
       "name": "GPT-6.2 Sol (Low)",
       "shortName": "GPT-6.2 Sol (Low)",
@@ -1345,7 +1477,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 62,
+      "rank": 68,
       "modelId": "f0537484-af30-4a8a-bf34-368c552e5cfd",
       "name": "Gemini 4 Hydrogen (Medium)",
       "shortName": "Gemini 4 Hydrogen (Medium)",
@@ -1367,7 +1499,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 63,
+      "rank": 69,
       "modelId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
       "name": "Step 5",
       "shortName": "Step 5",
@@ -1389,7 +1521,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 64,
+      "rank": 70,
       "modelId": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
       "name": "MiniMax-M4 (High)",
       "shortName": "MiniMax-M4 (High)",
@@ -1411,7 +1543,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 65,
+      "rank": 71,
       "modelId": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
       "name": "MiniMax-M4 (Low)",
       "shortName": "MiniMax-M4 (Low)",
@@ -1433,7 +1565,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 66,
+      "rank": 72,
       "modelId": "05776db7-f5c0-40f7-b824-079160f8cfa8",
       "name": "Claude Fable 5.1 (Low, Default Fallback)",
       "shortName": "Claude Fable 5.1 (Low, Default Fallback)",
@@ -1455,7 +1587,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 67,
+      "rank": 73,
       "modelId": "c441e158-a87d-4116-911b-93325e4b4f1c",
       "name": "GPT-6.1 Terra (Medium)",
       "shortName": "GPT-6.1 Terra (Medium)",
@@ -1477,7 +1609,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 68,
+      "rank": 74,
       "modelId": "d17d37b6-218d-4933-a82e-02a44da5d142",
       "name": "Amazon Ergo",
       "shortName": "Amazon Ergo",
@@ -1499,7 +1631,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 69,
+      "rank": 75,
       "modelId": "7d064a11-6e78-4030-b535-cdf940615041",
       "name": "Claude Haiku 5.5 (Max)",
       "shortName": "Claude Haiku 5.5 (Max)",
@@ -1521,7 +1653,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 70,
+      "rank": 76,
       "modelId": "9999672c-b687-4026-9c15-5cef02ff53bb",
       "name": "Muse Spark 1.3 (Max)",
       "shortName": "Muse Spark 1.3 (Max)",
@@ -1543,7 +1675,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 71,
+      "rank": 77,
       "modelId": "dbf63365-127f-41ee-9e51-81173adb3502",
       "name": "Muse Ember (Max)",
       "shortName": "Muse Ember (Max)",
@@ -1565,7 +1697,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 72,
+      "rank": 78,
       "modelId": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
       "name": "GLM-5.4 (High)",
       "shortName": "GLM-5.4 (High)",
@@ -1587,7 +1719,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 73,
+      "rank": 79,
       "modelId": "272f5f03-aea9-4675-a244-2b753b618cdf",
       "name": "Grok 4.7 (High)",
       "shortName": "Grok 4.7 (High)",
@@ -1609,7 +1741,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 74,
+      "rank": 80,
       "modelId": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
       "name": "Claude Haiku 5.5 (Xhigh)",
       "shortName": "Claude Haiku 5.5 (Xhigh)",
@@ -1631,7 +1763,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 75,
+      "rank": 81,
       "modelId": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
       "name": "Claude Opus 5.5 (Low, Default Fallback)",
       "shortName": "Claude Opus 5.5 (Low, Default Fallback)",
@@ -1653,7 +1785,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 76,
+      "rank": 82,
       "modelId": "59627802-1546-422c-9a65-65b61c022d36",
       "name": "Grok 4.7 (Xhigh)",
       "shortName": "Grok 4.7 (Xhigh)",
@@ -1675,7 +1807,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 77,
+      "rank": 83,
       "modelId": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
       "name": "Tencent Hy4",
       "shortName": "Tencent Hy4",
@@ -1697,7 +1829,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 78,
+      "rank": 84,
       "modelId": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
       "name": "GPT-6.1 Sol (Low)",
       "shortName": "GPT-6.1 Sol (Low)",
@@ -1719,7 +1851,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 79,
+      "rank": 85,
       "modelId": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
       "name": "Muse Ember (Xhigh)",
       "shortName": "Muse Ember (Xhigh)",
@@ -1741,7 +1873,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 80,
+      "rank": 86,
       "modelId": "b112af07-3bd5-4647-b09f-b23204361bb2",
       "name": "Qwen3.8 Max (0902)",
       "shortName": "Qwen3.8 Max (0902)",
@@ -1763,7 +1895,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 81,
+      "rank": 87,
       "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
       "name": "Ling 3.2 Flash",
       "shortName": "Ling 3.2 Flash",
@@ -1785,7 +1917,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 82,
+      "rank": 88,
       "modelId": "bcf8db0a-3bb6-4d82-9516-0f57370c85a6",
       "name": "GPT-5.6 Terra (Max)",
       "shortName": "GPT-5.6 Terra (Max)",
@@ -1807,7 +1939,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 83,
+      "rank": 89,
       "modelId": "cd684ea4-b475-4269-b001-d469d06d8a7a",
       "name": "GLM-5.3 (Max)",
       "shortName": "GLM-5.3 (Max)",
@@ -1829,7 +1961,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 84,
+      "rank": 90,
       "modelId": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
       "name": "DeepSeek V4.1 Flash 1017 (Max)",
       "shortName": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -1851,7 +1983,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 85,
+      "rank": 91,
       "modelId": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
       "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
       "shortName": "Claude Sonnet 5.5 (Medium, Default Fallback)",
@@ -1873,7 +2005,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 86,
+      "rank": 92,
       "modelId": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
       "name": "ERNIE 5.5 Flash Preview",
       "shortName": "ERNIE 5.5 Flash Preview",
@@ -1895,7 +2027,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 87,
+      "rank": 93,
       "modelId": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
       "name": "Grok 4.7 (Low)",
       "shortName": "Grok 4.7 (Low)",
@@ -1917,7 +2049,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 88,
+      "rank": 94,
       "modelId": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
       "name": "GLM-5.4 (Low)",
       "shortName": "GLM-5.4 (Low)",
@@ -1939,7 +2071,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 89,
+      "rank": 95,
       "modelId": "8a999846-4c1d-4ce7-a8b7-1310a7166fd7",
       "name": "Gemini 3.8 Flash (High)",
       "shortName": "Gemini 3.8 Flash (High)",
@@ -1961,7 +2093,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 90,
+      "rank": 96,
       "modelId": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
       "name": "Grok 4.6 (Xhigh)",
       "shortName": "Grok 4.6 (Xhigh)",
@@ -1983,7 +2115,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 91,
+      "rank": 97,
       "modelId": "e2ed7885-d46b-4da7-a873-f12f88af0081",
       "name": "Inkling 2 Small",
       "shortName": "Inkling 2 Small",
@@ -2005,7 +2137,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 92,
+      "rank": 98,
+      "modelId": "ebc6fe75-1350-43c7-b456-63c3a959bdee",
+      "name": "Beam 2.0 (Pre-RL Checkpoint)",
+      "shortName": "Beam 2.0 (Pre-RL Checkpoint)",
+      "creator": "Reflection",
+      "creatorSlug": "reflection",
+      "creatorLogo": "/img/logos/reflection.svg",
+      "intelligenceIndex": 31,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 99,
       "modelId": "0d3c777f-6817-42d7-9bb9-223314bc5a57",
       "name": "GPT-6.1 Terra (Non-reasoning)",
       "shortName": "GPT-6.1 Terra (Non-reasoning)",
@@ -2027,7 +2181,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 93,
+      "rank": 100,
       "modelId": "20829974-af06-497e-9f42-77fb958d43b9",
       "name": "Claude Haiku 5.5 (High)",
       "shortName": "Claude Haiku 5.5 (High)",
@@ -2049,7 +2203,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 94,
+      "rank": 101,
       "modelId": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
       "name": "MiMo-V2.6-Pro",
       "shortName": "MiMo-V2.6-Pro",
@@ -2071,7 +2225,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 95,
+      "rank": 102,
       "modelId": "539ed227-38f4-4bea-a015-117057c14b18",
       "name": "Ling 3.1 Flash 1019",
       "shortName": "Ling 3.1 Flash 1019",
@@ -2093,7 +2247,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 96,
+      "rank": 103,
       "modelId": "744fa3c1-42a7-4995-b138-fb6be11f463c",
       "name": "Gemini 3.8 Flash (Medium)",
       "shortName": "Gemini 3.8 Flash (Medium)",
@@ -2115,7 +2269,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 97,
+      "rank": 104,
       "modelId": "094ea3e3-ce41-419e-8bd1-723389663158",
       "name": "Step 5 Preview",
       "shortName": "Step 5 Preview",
@@ -2137,7 +2291,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 98,
+      "rank": 105,
       "modelId": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
       "name": "DeepSeek V4.1 Flash 1017 (High)",
       "shortName": "DeepSeek V4.1 Flash 1017 (High)",
@@ -2159,7 +2313,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 99,
+      "rank": 106,
       "modelId": "c955b262-a17f-4f1a-b097-6860b866295b",
       "name": "GPT-6.1 Terra (Low)",
       "shortName": "GPT-6.1 Terra (Low)",
@@ -2181,7 +2335,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 100,
+      "rank": 107,
       "modelId": "d49c8680-e29b-400e-9511-824f7ddebe07",
       "name": "MiniMax-M3.1-Flash",
       "shortName": "MiniMax-M3.1-Flash",
@@ -2203,7 +2357,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 101,
+      "rank": 108,
       "modelId": "19496b81-9f41-4214-a77a-1df803b3c5ae",
       "name": "GLM-5.3-Flash (Max)",
       "shortName": "GLM-5.3-Flash (Max)",
@@ -2225,7 +2379,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 102,
+      "rank": 109,
       "modelId": "5ca91b0e-0e47-4793-ace9-2ca763106e62",
       "name": "JoyAI-VL-Preview",
       "shortName": "JoyAI-VL-Preview",
@@ -2247,7 +2401,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 103,
+      "rank": 110,
       "modelId": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
       "name": "GPT-6 Luna (Max)",
       "shortName": "GPT-6 Luna (Max)",
@@ -2269,7 +2423,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 104,
+      "rank": 111,
       "modelId": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
       "name": "Qwen3.8-Flash-Next",
       "shortName": "Qwen3.8-Flash-Next",
@@ -2291,7 +2445,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 105,
+      "rank": 112,
       "modelId": "127de816-57d3-4037-8484-480a613cd413",
       "name": "MiMo-V2.6-Flash",
       "shortName": "MiMo-V2.6-Flash",
@@ -2313,7 +2467,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 106,
+      "rank": 113,
       "modelId": "88c68c50-03c1-458a-9292-bd398c27adc5",
       "name": "Gemini 4 Hydrogen (Low)",
       "shortName": "Gemini 4 Hydrogen (Low)",
@@ -2335,7 +2489,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 107,
+      "rank": 114,
       "modelId": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
       "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
       "shortName": "Claude Sonnet 5.5 (Low, Default Fallback)",
@@ -2357,7 +2511,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 108,
+      "rank": 115,
       "modelId": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
       "name": "Mistral Large 4 (High)",
       "shortName": "Mistral Large 4 (High)",
@@ -2379,7 +2533,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 109,
+      "rank": 116,
       "modelId": "34fc646a-0174-470e-9e62-d8df452210b3",
       "name": "Mistral Large 4 Preview",
       "shortName": "Mistral Large 4 Preview",
@@ -2401,7 +2555,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 110,
+      "rank": 117,
       "modelId": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
       "name": "Muse Spark Open (Xhigh)",
       "shortName": "Muse Spark Open (Xhigh)",
@@ -2423,7 +2577,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 111,
+      "rank": 118,
       "modelId": "af26fff4-8120-41be-a5f0-86aaea023f20",
       "name": "Claude Haiku 5.5 (Medium)",
       "shortName": "Claude Haiku 5.5 (Medium)",
@@ -2445,7 +2599,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 112,
+      "rank": 119,
       "modelId": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
       "name": "Qwen4 35B A3B (Xhigh)",
       "shortName": "Qwen4 35B A3B (Xhigh)",
@@ -2467,7 +2621,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 113,
+      "rank": 120,
       "modelId": "426d24c8-49ae-482a-b4a8-20f1c53f21c1",
       "name": "GPT-5.6 Luna (Max)",
       "shortName": "GPT-5.6 Luna (Max)",
@@ -2489,7 +2643,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 114,
+      "rank": 121,
       "modelId": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
       "name": "Tencent Hy4 Flash",
       "shortName": "Tencent Hy4 Flash",
@@ -2511,7 +2665,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 115,
+      "rank": 122,
       "modelId": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
       "name": "Solar Mini 4.5",
       "shortName": "Solar Mini 4.5",
@@ -2533,7 +2687,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 116,
+      "rank": 123,
       "modelId": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
       "name": "Agnes 2.5 Pro Theta",
       "shortName": "Agnes 2.5 Pro Theta",
@@ -2555,7 +2709,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 117,
+      "rank": 124,
       "modelId": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
       "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
       "shortName": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
@@ -2577,7 +2731,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 118,
+      "rank": 125,
       "modelId": "19813eb2-460a-475c-af65-810bb8660fec",
       "name": "GPT-6 Luna (Xhigh)",
       "shortName": "GPT-6 Luna (Xhigh)",
@@ -2599,7 +2753,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 119,
+      "rank": 126,
+      "modelId": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
+      "name": "Qwen4 35B A3B (High)",
+      "shortName": "Qwen4 35B A3B (High)",
+      "creator": "Alibaba",
+      "creatorSlug": "alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "intelligenceIndex": 23,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "qwen4-35b-a3b-high",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 127,
       "modelId": "27b24366-fd1a-44b7-8011-e24d7501318d",
       "name": "Mistral Large 4 (Medium)",
       "shortName": "Mistral Large 4 (Medium)",
@@ -2621,7 +2797,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 120,
+      "rank": 128,
+      "modelId": "4151e667-9456-4c94-907f-2526f9dc88af",
+      "name": "Qwen4 35B A3B (Low)",
+      "shortName": "Qwen4 35B A3B (Low)",
+      "creator": "Alibaba",
+      "creatorSlug": "alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "intelligenceIndex": 23,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "qwen4-35b-a3b-low",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 129,
       "modelId": "83173329-c09a-41f1-a028-a282a5f908d7",
       "name": "DeepSeek V4 Pro 0813 (Max)",
       "shortName": "DeepSeek V4 Pro 0813 (Max)",
@@ -2643,7 +2841,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 121,
+      "rank": 130,
       "modelId": "cc1e488b-8ba4-464d-875d-690166b15ad3",
       "name": "GLM-5.3 (Low)",
       "shortName": "GLM-5.3 (Low)",
@@ -2665,7 +2863,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 122,
+      "rank": 131,
       "modelId": "f232d373-e666-488c-b0f2-39ef90321f64",
       "name": "Ling-3.2-air",
       "shortName": "Ling-3.2-air",
@@ -2687,7 +2885,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 123,
+      "rank": 132,
       "modelId": "f6db039b-0f3b-485c-9d7f-982988e44f26",
       "name": "Gemini 3.8 Flash (Low)",
       "shortName": "Gemini 3.8 Flash (Low)",
@@ -2709,7 +2907,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 124,
+      "rank": 133,
       "modelId": "7d1229bc-deea-4717-ba5b-f59a35d991e3",
       "name": "GPT-6 Luna (High)",
       "shortName": "GPT-6 Luna (High)",
@@ -2731,7 +2929,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 125,
+      "rank": 134,
       "modelId": "e94c7595-a320-4c88-8f07-d9fd50fc4595",
       "name": "DeepSeek V4 Pro 0813 (High)",
       "shortName": "DeepSeek V4 Pro 0813 (High)",
@@ -2753,7 +2951,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 126,
+      "rank": 135,
       "modelId": "4cef9716-27a3-4ac3-9620-cd75135d7bbf",
       "name": "Nanbeige4.3-33B",
       "shortName": "Nanbeige4.3-33B",
@@ -2775,7 +2973,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 127,
+      "rank": 136,
       "modelId": "b01dee41-c62b-48ed-8d16-984adc405e5c",
       "name": "Qwen3.8 27B (Xhigh)",
       "shortName": "Qwen3.8 27B (Xhigh)",
@@ -2797,7 +2995,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 128,
+      "rank": 137,
       "modelId": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
       "name": "Inkling 2 Mini",
       "shortName": "Inkling 2 Mini",
@@ -2819,7 +3017,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 129,
+      "rank": 138,
       "modelId": "277f939a-985b-4b37-859d-b3eabc7c0b26",
       "name": "MiniMax-M3",
       "shortName": "MiniMax-M3",
@@ -2841,7 +3039,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 130,
+      "rank": 139,
       "modelId": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
       "name": "Claude Haiku 5.5 (Low)",
       "shortName": "Claude Haiku 5.5 (Low)",
@@ -2863,7 +3061,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 131,
+      "rank": 140,
       "modelId": "5720fd2f-873a-4765-8640-a153b38bd64d",
       "name": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
       "shortName": "DeepSeek V4.1 Flash 1017 (Non-reasoning)",
@@ -2885,7 +3083,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 132,
+      "rank": 141,
       "modelId": "b268d7c1-5a0b-41c1-9590-1d89e66cf156",
       "name": "JT-4.1 Flash 236B A21B",
       "shortName": "JT-4.1 Flash 236B A21B",
@@ -2907,7 +3105,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 133,
+      "rank": 142,
       "modelId": "36667da0-9222-4967-adbb-f7efa15ad213",
       "name": "GPT-6 Luna (Medium)",
       "shortName": "GPT-6 Luna (Medium)",
@@ -2929,7 +3127,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 134,
+      "rank": 143,
       "modelId": "6657d7de-a2a9-40bc-a32f-86e80ad63698",
       "name": "Qwen3.8 27B (Medium)",
       "shortName": "Qwen3.8 27B (Medium)",
@@ -2951,7 +3149,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 135,
+      "rank": 144,
       "modelId": "69468cce-7b5c-414a-b498-41df4c34df85",
       "name": "Beam 1.0",
       "shortName": "Beam 1.0",
@@ -2973,7 +3171,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 136,
+      "rank": 145,
       "modelId": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
       "name": "K2 Horizon 375B A23B",
       "shortName": "K2 Horizon 375B A23B",
@@ -2995,7 +3193,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 137,
+      "rank": 146,
       "modelId": "512d17ef-13d2-4f65-bf9b-154b0dec7e8d",
       "name": "Kimi K3 (Low)",
       "shortName": "Kimi K3 (Low)",
@@ -3017,7 +3215,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 138,
+      "rank": 147,
       "modelId": "7e30585f-fad7-40df-a8cb-03c1d96df38a",
       "name": "Qwen3.8 27B (Low)",
       "shortName": "Qwen3.8 27B (Low)",
@@ -3039,7 +3237,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 139,
+      "rank": 148,
       "modelId": "61b01ef1-bf47-428f-927a-9863c1a63598",
       "name": "Nanbeige4.3-3B",
       "shortName": "Nanbeige4.3-3B",
@@ -3061,7 +3259,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 140,
+      "rank": 149,
       "modelId": "08242385-ee91-4de6-be7f-271a6d9780ce",
       "name": "Apodex 1.1",
       "shortName": "Apodex 1.1",
@@ -3083,7 +3281,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 141,
+      "rank": 150,
       "modelId": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
       "name": "Solar Pro 4",
       "shortName": "Solar Pro 4",
@@ -3105,7 +3303,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 142,
+      "rank": 151,
       "modelId": "53b9e276-e360-4a39-9076-1a19d72c25fe",
       "name": "K2 Horizon MoVA 36B A4B",
       "shortName": "K2 Horizon MoVA 36B A4B",
@@ -3127,7 +3325,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 143,
+      "rank": 152,
       "modelId": "9034b7fc-11d6-433e-9b71-ec8520c487dd",
       "name": "K2 Horizon 32B",
       "shortName": "K2 Horizon 32B",
@@ -3149,7 +3347,29 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 144,
+      "rank": 153,
+      "modelId": "d3592abd-9b12-48be-abef-69e77074771c",
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "shortName": "Qwen4 35B A3B (Non-reasoning)",
+      "creator": "Alibaba",
+      "creatorSlug": "alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "intelligenceIndex": 14,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "qwen4-35b-a3b-non-reasoning",
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 154,
       "modelId": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
       "name": "Nemotron 3.5 Super VL",
       "shortName": "Nemotron 3.5 Super VL",
@@ -3171,7 +3391,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 145,
+      "rank": 155,
       "modelId": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
       "name": "Inkling (Xhigh)",
       "shortName": "Inkling (Xhigh)",
@@ -3193,7 +3413,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 146,
+      "rank": 156,
       "modelId": "7261504e-503c-4a66-a9d3-a3272cdf9ad6",
       "name": "Inkling Small",
       "shortName": "Inkling Small",
@@ -3215,7 +3435,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 147,
+      "rank": 157,
       "modelId": "d4f5b250-be37-4801-85e6-32fda4179337",
       "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
       "shortName": "DeepSeek V4 Pro 0813 (Non-reasoning)",
@@ -3237,7 +3457,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 148,
+      "rank": 158,
       "modelId": "093b9df2-ebee-4309-943f-5a7e88360adf",
       "name": "Gemini 3.5 Flash-Lite",
       "shortName": "Gemini 3.5 Flash-Lite",
@@ -3259,7 +3479,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 149,
+      "rank": 159,
       "modelId": "5b52def2-ac9b-4465-ad80-91ea8079e253",
       "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
       "shortName": "Nemotron 3 Ultra 550B A55B (Reasoning)",
@@ -3281,7 +3501,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 150,
+      "rank": 160,
       "modelId": "122a1fa1-976a-4089-87a2-5a0a13e2a52c",
       "name": "K2 Horizon 7B",
       "shortName": "K2 Horizon 7B",
@@ -3303,7 +3523,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 151,
+      "rank": 161,
       "modelId": "857c2ff4-8bc6-4ee3-9001-9d33dec2f3d3",
       "name": "Mi:dm K 3.0 Pro",
       "shortName": "Mi:dm K 3.0 Pro",
@@ -3325,7 +3545,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 152,
+      "rank": 162,
       "modelId": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
       "name": "MiniCPM5-15B-A2.5B",
       "shortName": "MiniCPM5-15B-A2.5B",
@@ -3347,7 +3567,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 153,
+      "rank": 163,
       "modelId": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
       "name": "Inkling (High)",
       "shortName": "Inkling (High)",
@@ -3369,7 +3589,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 154,
+      "rank": 164,
       "modelId": "353c92f3-2148-4c2d-9231-aa7e1322a1fd",
       "name": "Qwen3.8 27B (Non-reasoning)",
       "shortName": "Qwen3.8 27B (Non-reasoning)",
@@ -3391,7 +3611,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 155,
+      "rank": 165,
       "modelId": "bf9708d8-933d-44f6-affa-b696a7a650c9",
       "name": "GPT-6 Luna (Low)",
       "shortName": "GPT-6 Luna (Low)",
@@ -3413,7 +3633,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 156,
+      "rank": 166,
       "modelId": "f586801a-2cff-4e77-8322-577cd57bbdd1",
       "name": "Inkling Small (High)",
       "shortName": "Inkling Small (High)",
@@ -3435,7 +3655,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 157,
+      "rank": 167,
       "modelId": "63cb48ea-0b0c-4e07-8ded-6d28dec4fa28",
       "name": "GPT-6 Luna (Non-reasoning)",
       "shortName": "GPT-6 Luna (Non-reasoning)",
@@ -3457,7 +3677,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 158,
+      "rank": 168,
       "modelId": "8215372b-66ff-457b-855e-e8abeafc9571",
       "name": "A.X-K2",
       "shortName": "A.X-K2",
@@ -3479,7 +3699,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 159,
+      "rank": 169,
       "modelId": "18721247-4e56-4cf7-9a9d-c71cc60c0961",
       "name": "K-EXAONE 2.0",
       "shortName": "K-EXAONE 2.0",
@@ -3501,7 +3721,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 160,
+      "rank": 170,
       "modelId": "31da3a71-0773-47d9-8560-9f19f069926b",
       "name": "K2 Horizon 3.7B",
       "shortName": "K2 Horizon 3.7B",
@@ -3523,7 +3743,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 161,
+      "rank": 171,
       "modelId": "a6340098-d7ae-462d-b372-0a0a67fc44b4",
       "name": "Claude 4.5 Haiku (Reasoning)",
       "shortName": "Claude 4.5 Haiku (Reasoning)",
@@ -3545,7 +3765,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 162,
+      "rank": 172,
       "modelId": "29976311-665a-4b2f-ac72-557c33e0758e",
       "name": "Nemotron 3.5 Lightning",
       "shortName": "Nemotron 3.5 Lightning",
@@ -3567,7 +3787,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 163,
+      "rank": 173,
       "modelId": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
       "name": "Command A+",
       "shortName": "Command A+",
@@ -3589,7 +3809,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 164,
+      "rank": 174,
       "modelId": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
       "name": "Muse Glimmer (High)",
       "shortName": "Muse Glimmer (High)",
@@ -3611,7 +3831,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 165,
+      "rank": 175,
       "modelId": "598190f8-dc9c-4fea-a7ea-4b81c402ab18",
       "name": "Gemini 3.1 Flash-Lite",
       "shortName": "Gemini 3.1 Flash-Lite",
@@ -3633,7 +3853,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 166,
+      "rank": 176,
       "modelId": "c76e1f60-9766-4ac5-8717-2837a05924af",
       "name": "LFM3-1.7B",
       "shortName": "LFM3-1.7B",
@@ -3655,7 +3875,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 167,
+      "rank": 177,
       "modelId": "d80eb0f1-f62e-4d31-99d2-7a925eb126b0",
       "name": "Gemma 4 E4B (Reasoning)",
       "shortName": "Gemma 4 E4B (Reasoning)",
@@ -3677,7 +3897,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 168,
+      "rank": 178,
       "modelId": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
       "name": "Mistral Medium 3.5",
       "shortName": "Mistral Medium 3.5",
@@ -3699,7 +3919,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 169,
+      "rank": 179,
       "modelId": "3fd96175-4ef1-434c-8795-f873aec2abc1",
       "name": "Mistral Small 4 (Reasoning)",
       "shortName": "Mistral Small 4 (Reasoning)",
@@ -3721,7 +3941,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 170,
+      "rank": 180,
       "modelId": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
       "name": "Gemma 4 26B A4B (Reasoning)",
       "shortName": "Gemma 4 26B A4B (Reasoning)",
@@ -3743,7 +3963,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 171,
+      "rank": 181,
       "modelId": "cd26a386-4873-46ff-b853-d239050025a2",
       "name": "Gemma 4 31B (Reasoning)",
       "shortName": "Gemma 4 31B (Reasoning)",
@@ -3765,7 +3985,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 172,
+      "rank": 182,
       "modelId": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
       "name": "gpt-oss-120b (High)",
       "shortName": "gpt-oss-120b (High)",
@@ -3787,7 +4007,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 173,
+      "rank": 183,
       "modelId": "1e9907e0-ffac-4595-b006-962e4f1da7cf",
       "name": "North Mini Code",
       "shortName": "North Mini Code",
@@ -3809,7 +4029,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 174,
+      "rank": 184,
       "modelId": "9e9fb958-87f5-4835-a761-26102ef25898",
       "name": "K2 Horizon 0.9B",
       "shortName": "K2 Horizon 0.9B",
@@ -3831,7 +4051,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 175,
+      "rank": 185,
       "modelId": "2b17227e-a229-474f-a86d-0dacb76212ca",
       "name": "LFM3-VL-2B",
       "shortName": "LFM3-VL-2B",
@@ -3853,7 +4073,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 176,
+      "rank": 186,
       "modelId": "9ee13921-62a4-425a-a22b-df3302198d93",
       "name": "NVIDIA Nemotron 3 Nano 4B",
       "shortName": "NVIDIA Nemotron 3 Nano 4B",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:09:28.598Z",
+  "updatedAt": "2026-12-12T06:08:19.731Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -17,6 +17,34 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "gpt-6-3-astra",
+      "modelId": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "name": "GPT-6.3 Astra (Max)",
+      "provider": "OpenAI",
+      "creatorLogo": "/img/logos/openai.svg",
+      "contextLength": null,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "intelligenceIndex": 64,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "gpt-6-3-astra-persistent",
+      "modelId": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "provider": "OpenAI",
+      "creatorLogo": "/img/logos/openai.svg",
+      "contextLength": null,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "intelligenceIndex": 63,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "gemini-4-neon",
       "modelId": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
       "name": "Gemini 4 Neon (Xhigh)",
@@ -28,6 +56,20 @@
       "intelligenceIndex": 62,
       "isOpenWeights": null,
       "releaseDate": "2026-11-18",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "gpt-6-3-astra-xhigh",
+      "modelId": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "provider": "OpenAI",
+      "creatorLogo": "/img/logos/openai.svg",
+      "contextLength": null,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "intelligenceIndex": 62,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
       "huggingFaceUrl": null
     },
     {
@@ -84,6 +126,20 @@
       "intelligenceIndex": 62,
       "isOpenWeights": null,
       "releaseDate": "2026-11-09",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "gpt-6-3-astra-high",
+      "modelId": "76111b32-7646-4ecc-8b47-441b4cac4103",
+      "name": "GPT-6.3 Astra (High)",
+      "provider": "OpenAI",
+      "creatorLogo": "/img/logos/openai.svg",
+      "contextLength": null,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "intelligenceIndex": 61,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
       "huggingFaceUrl": null
     },
     {
@@ -182,6 +238,20 @@
       "intelligenceIndex": 57,
       "isOpenWeights": null,
       "releaseDate": "2026-11-17",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "gpt-6-3-astra-medium",
+      "modelId": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+      "name": "GPT-6.3 Astra (Medium)",
+      "provider": "OpenAI",
+      "creatorLogo": "/img/logos/openai.svg",
+      "contextLength": null,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "intelligenceIndex": 57,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
       "huggingFaceUrl": null
     },
     {
@@ -714,6 +784,20 @@
       "intelligenceIndex": 43,
       "isOpenWeights": null,
       "releaseDate": "2026-11-16",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "gpt-6-3-astra-low",
+      "modelId": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+      "name": "GPT-6.3 Astra (Low)",
+      "provider": "OpenAI",
+      "creatorLogo": "/img/logos/openai.svg",
+      "contextLength": null,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "intelligenceIndex": 43,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-11",
       "huggingFaceUrl": null
     },
     {
@@ -1599,6 +1683,34 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "qwen4-35b-a3b-high",
+      "modelId": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
+      "name": "Qwen4 35B A3B (High)",
+      "provider": "Alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.06,
+      "outputPerMillion": 0.36,
+      "intelligenceIndex": 23,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "qwen4-35b-a3b-low",
+      "modelId": "4151e667-9456-4c94-907f-2526f9dc88af",
+      "name": "Qwen4 35B A3B (Low)",
+      "provider": "Alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.06,
+      "outputPerMillion": 0.36,
+      "intelligenceIndex": 23,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "gpt-6-luna-xhigh",
       "modelId": "19813eb2-460a-475c-af65-810bb8660fec",
       "name": "GPT-6 Luna (Xhigh)",
@@ -1862,6 +1974,20 @@
       "intelligenceIndex": 16,
       "isOpenWeights": true,
       "releaseDate": "2026-08-14",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "qwen4-35b-a3b-non-reasoning",
+      "modelId": "d3592abd-9b12-48be-abef-69e77074771c",
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "provider": "Alibaba",
+      "creatorLogo": "/img/logos/alibaba.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.06,
+      "outputPerMillion": 0.36,
+      "intelligenceIndex": 14,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-04",
       "huggingFaceUrl": null
     },
     {
