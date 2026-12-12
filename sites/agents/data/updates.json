@@ -1,5 +1,68 @@
 [
  {
+  "date": "2026-12-12",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "使用 /eval-builder 测试和调优代码审查",
+  "url": "https://code.claude.com/docs/zh-CN/eval-builder"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "为您的组织强制启用 Bash 沙箱隔离",
+  "url": "https://code.claude.com/docs/zh-CN/sandbox-admin-config"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "Bash 沙箱隔离概述",
+  "url": "https://code.claude.com/docs/zh-CN/sandboxing"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "设置 Bash 沙箱隔离",
+  "url": "https://code.claude.com/docs/zh-CN/sandbox-setup"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "Bash 沙箱隔离参考",
+  "url": "https://code.claude.com/docs/zh-CN/sandbox-reference"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "Bash 沙箱隔离故障排除",
+  "url": "https://code.claude.com/docs/zh-CN/sandbox-troubleshooting"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Codex",
+  "type": "added",
+  "title": "GPT-6.3 Astra",
+  "url": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "ACP server (agy acp)",
+  "url": "https://antigravity.google/docs/cli/acp"
+ },
+ {
+  "date": "2026-12-12",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Agent Client Protocol (ACP)",
+  "url": "https://antigravity.google/docs/ide/extensions/acp"
+ },
+ {
   "date": "2026-12-10",
   "agent": "Claude Code",
   "type": "added",
