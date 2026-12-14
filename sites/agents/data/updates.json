@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-14",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Docs-only LLMs index",
+  "url": "https://antigravity.google/docs/llms.txt"
+ },
+ {
   "date": "2026-12-12",
   "agent": "Claude Code",
   "type": "added",

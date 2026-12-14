@@ -505,6 +505,7 @@
  "antigravity": {
   "https://antigravity.google/docs/changelog": "Changelog",
   "https://antigravity.google/docs/ide/extensions": "Antigravity extensions",
+  "https://antigravity.google/docs/llms.txt": "Docs-only LLMs index",
   "https://antigravity.google/docs/getting-started": "Doc Markdown",
   "https://antigravity.google/docs/overview": "Choose your Antigravity",
   "https://antigravity.google/docs/install": "Authenticate",
