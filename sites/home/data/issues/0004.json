@@ -1,0 +1,112 @@
+{
+  "number": 4,
+  "week": {
+    "start": "2026-12-06T16:00:00.000Z",
+    "end": "2026-12-13T16:00:00.000Z",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-13",
+    "isoWeek": "2026-W50",
+    "label": "2026 年 12 月 7 日 – 12 月 13 日"
+  },
+  "generatedAt": "2026-12-14T14:28:56.839Z",
+  "models": {
+    "status": "ok",
+    "from": "2026-12-06T08:08:10.835Z",
+    "to": "2026-12-13T04:54:12.709Z",
+    "leader": {
+      "family": "Claude Fable 5.2",
+      "score": 65
+    },
+    "leaderChanged": false,
+    "previousLeader": {
+      "family": "Claude Fable 5.2",
+      "score": 65
+    },
+    "tier1": [
+      {
+        "family": "Claude Fable 5.2",
+        "score": 65
+      },
+      {
+        "family": "GPT-6.3 Astra",
+        "score": 64
+      },
+      {
+        "family": "GPT-6.3 Astra (Persistent)",
+        "score": 63
+      },
+      {
+        "family": "Gemini 4 Neon",
+        "score": 62
+      },
+      {
+        "family": "GPT-6.2 Astra",
+        "score": 62
+      }
+    ],
+    "newEntries": [
+      {
+        "family": "GPT-6.3 Astra",
+        "tier": "T1",
+        "score": 64
+      },
+      {
+        "family": "GPT-6.3 Astra (Persistent)",
+        "tier": "T1",
+        "score": 63
+      },
+      {
+        "family": "Muse Ember 1.1",
+        "tier": "T5",
+        "score": 41
+      }
+    ],
+    "promoted": [],
+    "demoted": [],
+    "popular": [
+      {
+        "rank": 1,
+        "name": "DeepSeek V4.1 Flash 1017",
+        "provider": "DeepSeek"
+      },
+      {
+        "rank": 2,
+        "name": "Muse Ember 1.1 (free)",
+        "provider": "Meta"
+      },
+      {
+        "rank": 3,
+        "name": "GLM 5.3 Flash",
+        "provider": "Z.ai"
+      },
+      {
+        "rank": 4,
+        "name": "DeepSeek V4.1 Flash",
+        "provider": "DeepSeek"
+      },
+      {
+        "rank": 5,
+        "name": "Claude Opus 5.5",
+        "provider": "Anthropic"
+      }
+    ]
+  },
+  "articles": {
+    "status": "ok",
+    "items": [
+      {
+        "src": "OpenAI 开发者博客",
+        "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
+        "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+        "date": "2026-12-12"
+      }
+    ]
+  },
+  "tools": {
+    "status": "ok",
+    "baseline": false,
+    "total": 36,
+    "items": []
+  },
+  "publishedAt": "2026-12-14T14:28:56.839Z"
+}
