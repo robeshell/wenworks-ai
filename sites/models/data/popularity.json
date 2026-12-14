@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:54:13.089Z",
+  "updatedAt": "2026-12-14T03:59:13.442Z",
   "source": "OpenRouter",
   "window": "top-weekly",
   "items": [
@@ -11,8 +11,8 @@
       "provider": "DeepSeek",
       "providerSlug": "deepseek",
       "contextLength": 1048576,
-      "inputPerMillion": 0.15,
-      "outputPerMillion": 0.6,
+      "inputPerMillion": 0.3,
+      "outputPerMillion": 1.2,
       "inputModalities": [
         "text",
         "image"
@@ -23,62 +23,6 @@
     },
     {
       "rank": 2,
-      "id": "z-ai/glm-5.3-flash",
-      "canonicalSlug": "z-ai/glm-5.3-flash-20260826",
-      "name": "GLM 5.3 Flash",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.074,
-      "outputPerMillion": 0.24,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 3,
-      "id": "deepseek/deepseek-v4.1-flash",
-      "canonicalSlug": "deepseek/deepseek-v4.1-flash-20260910",
-      "name": "DeepSeek V4.1 Flash",
-      "provider": "DeepSeek",
-      "providerSlug": "deepseek",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.049999999999999996,
-      "outputPerMillion": 0.48,
-      "inputModalities": [
-        "text",
-        "image"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "anthropic/claude-opus-5.5",
-      "canonicalSlug": "anthropic/claude-opus-5.5-20260921",
-      "name": "Claude Opus 5.5",
-      "provider": "Anthropic",
-      "providerSlug": "anthropic",
-      "contextLength": 1000000,
-      "inputPerMillion": 4,
-      "outputPerMillion": 20,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 5,
       "id": "meta/muse-ember-1.1:free",
       "canonicalSlug": "meta/muse-ember-1.1-20261208",
       "name": "Muse Ember 1.1 (free)",
@@ -99,15 +43,15 @@
       ]
     },
     {
-      "rank": 6,
-      "id": "moonshotai/kimi-k3.1-pro",
-      "canonicalSlug": "moonshotai/kimi-k3.1-pro-20261023",
-      "name": "Kimi K3.1 Pro",
-      "provider": "MoonshotAI",
-      "providerSlug": "moonshotai",
+      "rank": 3,
+      "id": "z-ai/glm-5.3-flash",
+      "canonicalSlug": "z-ai/glm-5.3-flash-20260826",
+      "name": "GLM 5.3 Flash",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
       "contextLength": 1048576,
-      "inputPerMillion": 0.253,
-      "outputPerMillion": 8.1,
+      "inputPerMillion": 0.074,
+      "outputPerMillion": 0.24,
       "inputModalities": [
         "text",
         "image",
@@ -118,7 +62,44 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "id": "deepseek/deepseek-v4.1-flash",
+      "canonicalSlug": "deepseek/deepseek-v4.1-flash-20260910",
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "providerSlug": "deepseek",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.049999999999999996,
+      "outputPerMillion": 0.48,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "anthropic/claude-opus-5.5",
+      "canonicalSlug": "anthropic/claude-opus-5.5-20260921",
+      "name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "providerSlug": "anthropic",
+      "contextLength": 1000000,
+      "inputPerMillion": 4,
+      "outputPerMillion": 20,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 6,
       "id": "openai/gpt-6-luna",
       "canonicalSlug": "openai/gpt-6-luna-20260922",
       "name": "GPT-6 Luna",
@@ -131,6 +112,25 @@
         "file",
         "image",
         "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "moonshotai/kimi-k3.1-pro",
+      "canonicalSlug": "moonshotai/kimi-k3.1-pro-20261023",
+      "name": "Kimi K3.1 Pro",
+      "provider": "MoonshotAI",
+      "providerSlug": "moonshotai",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.22999999999999998,
+      "outputPerMillion": 8.1,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -175,14 +175,14 @@
     },
     {
       "rank": 10,
-      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "canonicalSlug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-      "name": "Nemotron 3 Ultra (free)",
-      "provider": "NVIDIA",
-      "providerSlug": "nvidia",
-      "contextLength": 1000000,
-      "inputPerMillion": 0,
-      "outputPerMillion": 0,
+      "id": "amazon/ergo-1.0",
+      "canonicalSlug": "amazon/ergo-1.0-20261201",
+      "name": "Amazon Ergo",
+      "provider": "Amazon",
+      "providerSlug": "amazon",
+      "contextLength": 1048576,
+      "inputPerMillion": 1,
+      "outputPerMillion": 3,
       "inputModalities": [
         "text"
       ],
@@ -192,14 +192,14 @@
     },
     {
       "rank": 11,
-      "id": "amazon/ergo-1.0",
-      "canonicalSlug": "amazon/ergo-1.0-20261201",
-      "name": "Amazon Ergo",
-      "provider": "Amazon",
-      "providerSlug": "amazon",
-      "contextLength": 1048576,
-      "inputPerMillion": 1,
-      "outputPerMillion": 3,
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "canonicalSlug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "name": "Nemotron 3 Ultra (free)",
+      "provider": "NVIDIA",
+      "providerSlug": "nvidia",
+      "contextLength": 1000000,
+      "inputPerMillion": 0,
+      "outputPerMillion": 0,
       "inputModalities": [
         "text"
       ],
@@ -249,6 +249,25 @@
     },
     {
       "rank": 14,
+      "id": "anthropic/claude-sonnet-5.5",
+      "canonicalSlug": "anthropic/claude-sonnet-5.5-20260928",
+      "name": "Claude Sonnet 5.5",
+      "provider": "Anthropic",
+      "providerSlug": "anthropic",
+      "contextLength": 1000000,
+      "inputPerMillion": 2,
+      "outputPerMillion": 10,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 15,
       "id": "meta/muse-spark-1.3-contributor",
       "canonicalSlug": "meta/muse-spark-1.3-contributor-20260902",
       "name": "Muse Spark 1.3 Contributor",
@@ -268,34 +287,15 @@
       ]
     },
     {
-      "rank": 15,
-      "id": "anthropic/claude-sonnet-5.5",
-      "canonicalSlug": "anthropic/claude-sonnet-5.5-20260928",
-      "name": "Claude Sonnet 5.5",
-      "provider": "Anthropic",
-      "providerSlug": "anthropic",
-      "contextLength": 1000000,
-      "inputPerMillion": 2,
-      "outputPerMillion": 10,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
       "rank": 16,
-      "id": "z-ai/glm-5.3",
-      "canonicalSlug": "z-ai/glm-5.3-20260816",
-      "name": "GLM 5.3",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.0697,
-      "outputPerMillion": 1.4,
+      "id": "upstage/solar-mini-4-5",
+      "canonicalSlug": "upstage/solar-mini-4-5-20261125",
+      "name": "Solar Mini 4.5",
+      "provider": "Upstage",
+      "providerSlug": "upstage",
+      "contextLength": 524288,
+      "inputPerMillion": 0.01,
+      "outputPerMillion": 0.04,
       "inputModalities": [
         "text"
       ],
@@ -324,14 +324,14 @@
     },
     {
       "rank": 18,
-      "id": "upstage/solar-mini-4-5",
-      "canonicalSlug": "upstage/solar-mini-4-5-20261125",
-      "name": "Solar Mini 4.5",
-      "provider": "Upstage",
-      "providerSlug": "upstage",
-      "contextLength": 524288,
-      "inputPerMillion": 0.01,
-      "outputPerMillion": 0.04,
+      "id": "z-ai/glm-5.3",
+      "canonicalSlug": "z-ai/glm-5.3-20260816",
+      "name": "GLM 5.3",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.0697,
+      "outputPerMillion": 1.4,
       "inputModalities": [
         "text"
       ],
@@ -341,14 +341,14 @@
     },
     {
       "rank": 19,
-      "id": "nvidia/nemotron-3.5-super-vl:free",
-      "canonicalSlug": "nvidia/nemotron-3.5-super-vl-20261015",
-      "name": "Nemotron 3.5 Super VL (free)",
-      "provider": "NVIDIA",
-      "providerSlug": "nvidia",
-      "contextLength": 1000000,
-      "inputPerMillion": 0,
-      "outputPerMillion": 0,
+      "id": "z-ai/glm-5.4",
+      "canonicalSlug": "z-ai/glm-5.4-20261202",
+      "name": "GLM 5.4",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
+      "contextLength": 1048576,
+      "inputPerMillion": 1.4,
+      "outputPerMillion": 4.4,
       "inputModalities": [
         "text",
         "image",
@@ -360,14 +360,14 @@
     },
     {
       "rank": 20,
-      "id": "z-ai/glm-5.4",
-      "canonicalSlug": "z-ai/glm-5.4-20261202",
-      "name": "GLM 5.4",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 1.4,
-      "outputPerMillion": 4.4,
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "canonicalSlug": "nvidia/nemotron-3.5-super-vl-20261015",
+      "name": "Nemotron 3.5 Super VL (free)",
+      "provider": "NVIDIA",
+      "providerSlug": "nvidia",
+      "contextLength": 1000000,
+      "inputPerMillion": 0,
+      "outputPerMillion": 0,
       "inputModalities": [
         "text",
         "image",
@@ -396,6 +396,25 @@
     },
     {
       "rank": 22,
+      "id": "anthropic/claude-fable-5.2",
+      "canonicalSlug": "anthropic/claude-fable-5.2-20261109",
+      "name": "Claude Fable 5.2",
+      "provider": "Anthropic",
+      "providerSlug": "anthropic",
+      "contextLength": 1000000,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 23,
       "id": "meta/muse-ember",
       "canonicalSlug": "meta/muse-ember-20261109",
       "name": "Muse Ember",
@@ -416,7 +435,7 @@
       ]
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "xiaomi/mimo-v2.6-flash",
       "canonicalSlug": "xiaomi/mimo-v2.6-flash-20260921",
       "name": "MiMo-V2.6-Flash",
@@ -436,43 +455,7 @@
       ]
     },
     {
-      "rank": 24,
-      "id": "anthropic/claude-fable-5.2",
-      "canonicalSlug": "anthropic/claude-fable-5.2-20261109",
-      "name": "Claude Fable 5.2",
-      "provider": "Anthropic",
-      "providerSlug": "anthropic",
-      "contextLength": 1000000,
-      "inputPerMillion": 8,
-      "outputPerMillion": 40,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
       "rank": 25,
-      "id": "deepseek/deepseek-v4-flash",
-      "canonicalSlug": "deepseek/deepseek-v4-flash-20260423",
-      "name": "DeepSeek V4 Flash 0423",
-      "provider": "DeepSeek",
-      "providerSlug": "deepseek",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.09,
-      "outputPerMillion": 0.18,
-      "inputModalities": [
-        "text"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 26,
       "id": "openai/gpt-6.1-sol",
       "canonicalSlug": "openai/gpt-6.1-sol-20260929",
       "name": "GPT-6.1 Sol",
@@ -491,7 +474,43 @@
       ]
     },
     {
+      "rank": 26,
+      "id": "qwen/qwen4-35b-a3b",
+      "canonicalSlug": "qwen/qwen4-35b-a3b-20261203",
+      "name": "Qwen4 35B A3B",
+      "provider": "Qwen",
+      "providerSlug": "qwen",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.024,
+      "outputPerMillion": 0.144,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
       "rank": 27,
+      "id": "deepseek/deepseek-v4-flash",
+      "canonicalSlug": "deepseek/deepseek-v4-flash-20260423",
+      "name": "DeepSeek V4 Flash 0423",
+      "provider": "DeepSeek",
+      "providerSlug": "deepseek",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.09,
+      "outputPerMillion": 0.18,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 28,
       "id": "google/gemini-3.8-flash",
       "canonicalSlug": "google/gemini-3.8-flash-20260902",
       "name": "Gemini 3.8 Flash",
@@ -512,34 +531,15 @@
       ]
     },
     {
-      "rank": 28,
-      "id": "qwen/qwen4-35b-a3b",
-      "canonicalSlug": "qwen/qwen4-35b-a3b-20261203",
-      "name": "Qwen4 35B A3B",
-      "provider": "Qwen",
-      "providerSlug": "qwen",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.024,
-      "outputPerMillion": 0.144,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
       "rank": 29,
-      "id": "thinkingmachines/inkling-2-small",
-      "canonicalSlug": "thinkingmachines/inkling-2-small-20261107",
-      "name": "Inkling 2 Small",
-      "provider": "Thinking Machines",
-      "providerSlug": "thinkingmachines",
+      "id": "tencent/hy4",
+      "canonicalSlug": "tencent/hy4-20261104",
+      "name": "Hy4",
+      "provider": "Tencent",
+      "providerSlug": "tencent",
       "contextLength": 1048576,
-      "inputPerMillion": 0.3,
-      "outputPerMillion": 1,
+      "inputPerMillion": 0.417,
+      "outputPerMillion": 1.2505,
       "inputModalities": [
         "text",
         "image"
@@ -550,14 +550,14 @@
     },
     {
       "rank": 30,
-      "id": "tencent/hy4",
-      "canonicalSlug": "tencent/hy4-20261104",
-      "name": "Hy4",
-      "provider": "Tencent",
-      "providerSlug": "tencent",
+      "id": "thinkingmachines/inkling-2-small",
+      "canonicalSlug": "thinkingmachines/inkling-2-small-20261107",
+      "name": "Inkling 2 Small",
+      "provider": "Thinking Machines",
+      "providerSlug": "thinkingmachines",
       "contextLength": 1048576,
-      "inputPerMillion": 0.417,
-      "outputPerMillion": 1.2505,
+      "inputPerMillion": 0.3,
+      "outputPerMillion": 1,
       "inputModalities": [
         "text",
         "image"
@@ -647,16 +647,18 @@
     },
     {
       "rank": 35,
-      "id": "z-ai/glm-5.2",
-      "canonicalSlug": "z-ai/glm-5.2-20260616",
-      "name": "GLM 5.2",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.62,
-      "outputPerMillion": 2.42,
+      "id": "qwen/qwen3.8-27b",
+      "canonicalSlug": "qwen/qwen3.8-27b-20260814",
+      "name": "Qwen3.8 27B",
+      "provider": "Qwen",
+      "providerSlug": "qwen",
+      "contextLength": 1024000,
+      "inputPerMillion": 0.44999999999999996,
+      "outputPerMillion": 3,
       "inputModalities": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -664,65 +666,6 @@
     },
     {
       "rank": 36,
-      "id": "minimax/minimax-m4",
-      "canonicalSlug": "minimax/minimax-m4-20261203",
-      "name": "MiniMax M4",
-      "provider": "MiniMax",
-      "providerSlug": "minimax",
-      "contextLength": 1000000,
-      "inputPerMillion": 0.7999999999999999,
-      "outputPerMillion": 3.1,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 37,
-      "id": "qwen/qwen3.8-27b",
-      "canonicalSlug": "qwen/qwen3.8-27b-20260814",
-      "name": "Qwen3.8 27B",
-      "provider": "Qwen",
-      "providerSlug": "qwen",
-      "contextLength": 1024000,
-      "inputPerMillion": 0.06,
-      "outputPerMillion": 1.96,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 38,
-      "id": "google/gemini-4-carbon",
-      "canonicalSlug": "google/gemini-4-carbon-20261110",
-      "name": "Gemini 4 Carbon",
-      "provider": "Google",
-      "providerSlug": "google",
-      "contextLength": 1048576,
-      "inputPerMillion": 4,
-      "outputPerMillion": 20,
-      "inputModalities": [
-        "audio",
-        "file",
-        "image",
-        "text",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 39,
       "id": "google/gemini-3-flash-preview",
       "canonicalSlug": "google/gemini-3-flash-preview-20251217",
       "name": "Gemini 3 Flash Preview",
@@ -743,7 +686,43 @@
       ]
     },
     {
-      "rank": 40,
+      "rank": 37,
+      "id": "minimax/minimax-m4",
+      "canonicalSlug": "minimax/minimax-m4-20261203",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "providerSlug": "minimax",
+      "contextLength": 1000000,
+      "inputPerMillion": 0.7999999999999999,
+      "outputPerMillion": 3.1,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "z-ai/glm-5.2",
+      "canonicalSlug": "z-ai/glm-5.2-20260616",
+      "name": "GLM 5.2",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.62,
+      "outputPerMillion": 2.42,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 39,
       "id": "qwen/qwen3.8-flash",
       "canonicalSlug": "qwen/qwen3.8-flash-20260826",
       "name": "Qwen3.8 Flash",
@@ -755,6 +734,27 @@
       "inputModalities": [
         "text",
         "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "google/gemini-4-carbon",
+      "canonicalSlug": "google/gemini-4-carbon-20261110",
+      "name": "Gemini 4 Carbon",
+      "provider": "Google",
+      "providerSlug": "google",
+      "contextLength": 1048576,
+      "inputPerMillion": 4,
+      "outputPerMillion": 20,
+      "inputModalities": [
+        "audio",
+        "file",
+        "image",
+        "text",
         "video"
       ],
       "outputModalities": [
@@ -780,25 +780,6 @@
     },
     {
       "rank": 42,
-      "id": "moonshotai/kimi-k3",
-      "canonicalSlug": "moonshotai/kimi-k3-20260715",
-      "name": "Kimi K3",
-      "provider": "MoonshotAI",
-      "providerSlug": "moonshotai",
-      "contextLength": 1048576,
-      "inputPerMillion": 1.5,
-      "outputPerMillion": 7.5,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 43,
       "id": "google/gemma-4-31b-it",
       "canonicalSlug": "google/gemma-4-31b-it-20260402",
       "name": "Gemma 4 31B",
@@ -817,26 +798,26 @@
       ]
     },
     {
-      "rank": 44,
-      "id": "openai/gpt-6.2-astra",
-      "canonicalSlug": "openai/gpt-6.2-astra-20261117",
-      "name": "GPT-6.2 Astra",
-      "provider": "OpenAI",
-      "providerSlug": "openai",
-      "contextLength": 1050000,
-      "inputPerMillion": 8,
-      "outputPerMillion": 40,
+      "rank": 43,
+      "id": "moonshotai/kimi-k3",
+      "canonicalSlug": "moonshotai/kimi-k3-20260715",
+      "name": "Kimi K3",
+      "provider": "MoonshotAI",
+      "providerSlug": "moonshotai",
+      "contextLength": 1048576,
+      "inputPerMillion": 1.5,
+      "outputPerMillion": 7.5,
       "inputModalities": [
-        "file",
+        "text",
         "image",
-        "text"
+        "video"
       ],
       "outputModalities": [
         "text"
       ]
     },
     {
-      "rank": 45,
+      "rank": 44,
       "id": "minimax/minimax-m3",
       "canonicalSlug": "minimax/minimax-m3-20260531",
       "name": "MiniMax M3",
@@ -855,7 +836,7 @@
       ]
     },
     {
-      "rank": 46,
+      "rank": 45,
       "id": "google/gemini-3.1-flash-lite",
       "canonicalSlug": "google/gemini-3.1-flash-lite-20260507",
       "name": "Gemini 3.1 Flash Lite",
@@ -876,7 +857,7 @@
       ]
     },
     {
-      "rank": 47,
+      "rank": 46,
       "id": "openai/gpt-oss-120b",
       "canonicalSlug": "openai/gpt-oss-120b",
       "name": "gpt-oss-120b",
@@ -886,6 +867,25 @@
       "inputPerMillion": 0.09,
       "outputPerMillion": 0.36,
       "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 47,
+      "id": "openai/gpt-6.2-astra",
+      "canonicalSlug": "openai/gpt-6.2-astra-20261117",
+      "name": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "providerSlug": "openai",
+      "contextLength": 1050000,
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "inputModalities": [
+        "file",
+        "image",
         "text"
       ],
       "outputModalities": [
@@ -913,6 +913,23 @@
     },
     {
       "rank": 49,
+      "id": "scaledown/toolcall:free",
+      "canonicalSlug": "scaledown/toolcall-20261201",
+      "name": "Toolcall (free)",
+      "provider": "ScaleDown",
+      "providerSlug": "scaledown",
+      "contextLength": 1000000,
+      "inputPerMillion": 0,
+      "outputPerMillion": 0,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 50,
       "id": "openai/gpt-6-luna-pro",
       "canonicalSlug": "openai/gpt-6-luna-pro-20260922",
       "name": "GPT-6 Luna Pro",
@@ -925,25 +942,6 @@
         "file",
         "image",
         "text"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 50,
-      "id": "qwen/qwen4-max",
-      "canonicalSlug": "qwen/qwen4-max-20261115",
-      "name": "Qwen4 Max",
-      "provider": "Qwen",
-      "providerSlug": "qwen",
-      "contextLength": 1000000,
-      "inputPerMillion": 1.4249999999999998,
-      "outputPerMillion": 4.2749999999999995,
-      "inputModalities": [
-        "text",
-        "image",
-        "video"
       ],
       "outputModalities": [
         "text"
