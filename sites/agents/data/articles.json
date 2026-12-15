@@ -1,6 +1,13 @@
 [
  {
   "src": "OpenAI 开发者博客",
+  "title": "Building a photorealistic browser game with GPT-6.3 Astra",
+  "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+  "date": "2026-12-15",
+  "seen": "2026-12-15"
+ },
+ {
+  "src": "OpenAI 开发者博客",
   "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding",
   "url": "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
   "date": "2026-12-12",
