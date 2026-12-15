@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:59:12.902Z",
+  "updatedAt": "2026-12-15T10:19:49.338Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -4074,6 +4074,28 @@
     },
     {
       "rank": 186,
+      "modelId": "feb02d3b-ff8d-4ed4-b165-13f8d4a7192c",
+      "name": "Gemma 4 12B (Reasoning)",
+      "shortName": "Gemma 4 12B (Reasoning)",
+      "creator": "Google",
+      "creatorSlug": "google",
+      "creatorLogo": "/img/logos/google.svg",
+      "intelligenceIndex": 3,
+      "codingIndex": null,
+      "agenticIndex": null,
+      "gpqa": null,
+      "hle": null,
+      "scicode": null,
+      "terminalbench": null,
+      "lcr": null,
+      "isReasoning": false,
+      "slug": "gemma-4-12b",
+      "isOpenWeights": null,
+      "releaseDate": "2026-06-03",
+      "huggingFaceUrl": null
+    },
+    {
+      "rank": 187,
       "modelId": "2b17227e-a229-474f-a86d-0dacb76212ca",
       "name": "LFM3-VL-2B",
       "shortName": "LFM3-VL-2B",
@@ -4095,7 +4117,7 @@
       "huggingFaceUrl": null
     },
     {
-      "rank": 187,
+      "rank": 188,
       "modelId": "9ee13921-62a4-425a-a22b-df3302198d93",
       "name": "NVIDIA Nemotron 3 Nano 4B",
       "shortName": "NVIDIA Nemotron 3 Nano 4B",

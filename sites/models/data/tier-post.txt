@@ -1,4 +1,4 @@
-大模型梯队榜更新（12月13日）
+大模型梯队榜更新（12月15日）
 
 第一梯队：Claude Fable 5.2、GPT-6.3 Astra、GPT-6.3 Astra (Persistent)、Gemini 4 Neon、GPT-6.2 Astra
 本期梯队没有变化。
