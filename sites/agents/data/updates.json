@@ -1,5 +1,117 @@
 [
  {
+  "date": "2026-12-16",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "Claude Desktop 中的 SSH 会话",
+  "url": "https://code.claude.com/docs/zh-CN/desktop-ssh"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "排除 Claude Desktop 中 SSH 会话的故障",
+  "url": "https://code.claude.com/docs/zh-CN/desktop-ssh-troubleshooting"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "管理组织的 SSH 会话",
+  "url": "https://code.claude.com/docs/zh-CN/desktop-ssh-admin"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Workspace trust",
+  "url": "https://antigravity.google/docs/workspace-trust"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Business overview",
+  "url": "https://antigravity.google/docs/business"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Gemini API",
+  "url": "https://antigravity.google/docs/gemini-api"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Gemini Team plans",
+  "url": "https://antigravity.google/docs/teams"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Gemini Enterprise plans",
+  "url": "https://antigravity.google/docs/enterprise"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Gemini admin console",
+  "url": "https://antigravity.google/docs/business/gemini-admin-console"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Enterprise authentication",
+  "url": "https://antigravity.google/docs/business/authentication"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Google Cloud console",
+  "url": "https://antigravity.google/docs/business/security"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Models and hybrid execution",
+  "url": "https://antigravity.google/docs/business/models"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Networking and endpoints",
+  "url": "https://antigravity.google/docs/business/networking"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Business troubleshooting",
+  "url": "https://antigravity.google/docs/business/troubleshooting"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Pay as you go",
+  "url": "https://antigravity.google/docs/pay-as-you-go"
+ },
+ {
+  "date": "2026-12-16",
+  "agent": "Antigravity CLI",
+  "type": "price",
+  "title": "官方定价页上的价格数字有变化，本站价格表可能需要更新",
+  "url": "https://antigravity.google/pricing"
+ },
+ {
   "date": "2026-12-15",
   "agent": "Claude Code",
   "type": "renamed",
