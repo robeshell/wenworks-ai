@@ -1,5 +1,110 @@
 [
  {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "并行运行 Agent",
+  "url": "https://code.claude.com/docs/zh-CN/agents"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "使用 Agent 视图管理多个 Agent",
+  "url": "https://code.claude.com/docs/zh-CN/agent-view"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "向您的其他 Claude Code 会话发送消息",
+  "url": "https://code.claude.com/docs/zh-CN/cross-session-messaging"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "将会话输出作为 Artifact 共享",
+  "url": "https://code.claude.com/docs/zh-CN/artifacts"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "创建市场",
+  "url": "https://code.claude.com/docs/zh-CN/plugins/create-marketplace"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "托管和维护市场",
+  "url": "https://code.claude.com/docs/zh-CN/plugins/host-marketplace"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "为您的组织管理 Claude Code 插件",
+  "url": "https://code.claude.com/docs/zh-CN/plugins/org"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "为您的组织管理 mod",
+  "url": "https://code.claude.com/docs/zh-CN/plugins/mods/admin"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "Claude Platform on AWS 上的 Claude Code",
+  "url": "https://code.claude.com/docs/zh-CN/claude-platform-on-aws"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "为 HIPAA 就绪组织设置 Claude Code",
+  "url": "https://code.claude.com/docs/zh-CN/hipaa-setup"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "将困难决策升级给顾问工具处理",
+  "url": "https://code.claude.com/docs/zh-CN/advisor"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "检查点功能",
+  "url": "https://code.claude.com/docs/zh-CN/checkpointing"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "频道参考",
+  "url": "https://code.claude.com/docs/zh-CN/channels-reference"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "快速入门",
+  "url": "https://code.claude.com/docs/zh-CN/agent-sdk/quickstart"
+ },
+ {
+  "date": "2026-12-17",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "使用 skill 扩展 Agent",
+  "url": "https://code.claude.com/docs/zh-CN/agent-sdk/skills"
+ },
+ {
   "date": "2026-12-16",
   "agent": "Claude Code",
   "type": "added",
