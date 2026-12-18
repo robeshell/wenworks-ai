@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-18T05:52:49.471Z",
+  "updatedAt": "2026-12-18T17:53:11.162Z",
   "source": "OpenRouter",
   "window": "top-weekly",
   "items": [
     {
       "rank": 1,
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "canonicalSlug": "deepseek/deepseek-v4.1-flash-20261017",
-      "name": "DeepSeek V4.1 Flash 1017",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "canonicalSlug": "deepseek/deepseek-v4.1-flash-20261214",
+      "name": "DeepSeek V4.1 Flash 1214",
       "provider": "DeepSeek",
       "providerSlug": "deepseek",
       "contextLength": 1048576,
-      "inputPerMillion": 0.09999999999999999,
-      "outputPerMillion": 0.39999999999999997,
+      "inputPerMillion": 0.034,
+      "outputPerMillion": 0.55,
       "inputModalities": [
         "text",
         "image"
@@ -23,14 +23,14 @@
     },
     {
       "rank": 2,
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "canonicalSlug": "deepseek/deepseek-v4.1-flash-20261214",
-      "name": "DeepSeek V4.1 Flash 1214",
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "canonicalSlug": "deepseek/deepseek-v4.1-flash-20261017",
+      "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
       "providerSlug": "deepseek",
       "contextLength": 1048576,
-      "inputPerMillion": 0.034,
-      "outputPerMillion": 0.45999999999999996,
+      "inputPerMillion": 0.09999999999999999,
+      "outputPerMillion": 0.39999999999999997,
       "inputModalities": [
         "text",
         "image"
@@ -65,8 +65,8 @@
       "provider": "Z.ai",
       "providerSlug": "z-ai",
       "contextLength": 1048576,
-      "inputPerMillion": 0.074,
-      "outputPerMillion": 0.24,
+      "inputPerMillion": 0.041999999999999996,
+      "outputPerMillion": 0.184,
       "inputModalities": [
         "text",
         "image",
@@ -176,8 +176,8 @@
       "provider": "MiniMax",
       "providerSlug": "minimax",
       "contextLength": 1048576,
-      "inputPerMillion": 0.15,
-      "outputPerMillion": 0.6,
+      "inputPerMillion": 0.075,
+      "outputPerMillion": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -364,8 +364,8 @@
       "provider": "Qwen",
       "providerSlug": "qwen",
       "contextLength": 1048576,
-      "inputPerMillion": 0.02,
-      "outputPerMillion": 0.15,
+      "inputPerMillion": 0.06,
+      "outputPerMillion": 0.36,
       "inputModalities": [
         "text",
         "image",
@@ -414,27 +414,6 @@
     },
     {
       "rank": 23,
-      "id": "meta/muse-ember",
-      "canonicalSlug": "meta/muse-ember-20261109",
-      "name": "Muse Ember",
-      "provider": "Meta",
-      "providerSlug": "meta",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.09999999999999999,
-      "outputPerMillion": 0.5,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 24,
       "id": "deepseek/deepseek-v4-flash",
       "canonicalSlug": "deepseek/deepseek-v4-flash-20260423",
       "name": "DeepSeek V4 Flash 0423",
@@ -451,7 +430,7 @@
       ]
     },
     {
-      "rank": 25,
+      "rank": 24,
       "id": "anthropic/claude-fable-5.2",
       "canonicalSlug": "anthropic/claude-fable-5.2-20261109",
       "name": "Claude Fable 5.2",
@@ -464,6 +443,27 @@
         "text",
         "image",
         "file"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 25,
+      "id": "meta/muse-ember",
+      "canonicalSlug": "meta/muse-ember-20261109",
+      "name": "Muse Ember",
+      "provider": "Meta",
+      "providerSlug": "meta",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.09999999999999999,
+      "outputPerMillion": 0.5,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
       ],
       "outputModalities": [
         "text"
@@ -488,6 +488,27 @@
     },
     {
       "rank": 27,
+      "id": "meta/muse-ember-1.1",
+      "canonicalSlug": "meta/muse-ember-1.1-20261208",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "providerSlug": "meta",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.07,
+      "outputPerMillion": 0.35,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 28,
       "id": "google/gemini-3.8-flash",
       "canonicalSlug": "google/gemini-3.8-flash-20260902",
       "name": "Gemini 3.8 Flash",
@@ -508,7 +529,7 @@
       ]
     },
     {
-      "rank": 28,
+      "rank": 29,
       "id": "openai/gpt-6.1-terra",
       "canonicalSlug": "openai/gpt-6.1-terra-20261026",
       "name": "GPT-6.1 Terra",
@@ -521,27 +542,6 @@
         "file",
         "image",
         "text"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 29,
-      "id": "meta/muse-ember-1.1",
-      "canonicalSlug": "meta/muse-ember-1.1-20261208",
-      "name": "Muse Ember 1.1",
-      "provider": "Meta",
-      "providerSlug": "meta",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.07,
-      "outputPerMillion": 0.35,
-      "inputModalities": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
       ],
       "outputModalities": [
         "text"
@@ -665,6 +665,27 @@
     },
     {
       "rank": 36,
+      "id": "google/gemini-3-flash-preview",
+      "canonicalSlug": "google/gemini-3-flash-preview-20251217",
+      "name": "Gemini 3 Flash Preview",
+      "provider": "Google",
+      "providerSlug": "google",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.5,
+      "outputPerMillion": 3,
+      "inputModalities": [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 37,
       "id": "google/gemma-4-31b-it",
       "canonicalSlug": "google/gemma-4-31b-it-20260402",
       "name": "Gemma 4 31B",
@@ -683,7 +704,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": "qwen/qwen3.8-27b",
       "canonicalSlug": "qwen/qwen3.8-27b-20260814",
       "name": "Qwen3.8 27B",
@@ -695,27 +716,6 @@
       "inputModalities": [
         "text",
         "image",
-        "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 38,
-      "id": "google/gemini-3-flash-preview",
-      "canonicalSlug": "google/gemini-3-flash-preview-20251217",
-      "name": "Gemini 3 Flash Preview",
-      "provider": "Google",
-      "providerSlug": "google",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.5,
-      "outputPerMillion": 3,
-      "inputModalities": [
-        "text",
-        "image",
-        "file",
-        "audio",
         "video"
       ],
       "outputModalities": [
@@ -817,6 +817,25 @@
     },
     {
       "rank": 44,
+      "id": "minimax/minimax-m4",
+      "canonicalSlug": "minimax/minimax-m4-20261203",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "providerSlug": "minimax",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.7999999999999999,
+      "outputPerMillion": 3.1,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 45,
       "id": "moonshotai/kimi-k3",
       "canonicalSlug": "moonshotai/kimi-k3-20260715",
       "name": "Kimi K3",
@@ -835,7 +854,7 @@
       ]
     },
     {
-      "rank": 45,
+      "rank": 46,
       "id": "google/gemini-4-carbon",
       "canonicalSlug": "google/gemini-4-carbon-20261110",
       "name": "Gemini 4 Carbon",
@@ -850,23 +869,6 @@
         "image",
         "text",
         "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 46,
-      "id": "z-ai/glm-5.2",
-      "canonicalSlug": "z-ai/glm-5.2-20260616",
-      "name": "GLM 5.2",
-      "provider": "Z.ai",
-      "providerSlug": "z-ai",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.62,
-      "outputPerMillion": 2.42,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
@@ -893,6 +895,23 @@
     },
     {
       "rank": 48,
+      "id": "z-ai/glm-5.2",
+      "canonicalSlug": "z-ai/glm-5.2-20260616",
+      "name": "GLM 5.2",
+      "provider": "Z.ai",
+      "providerSlug": "z-ai",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.62,
+      "outputPerMillion": 2.42,
+      "inputModalities": [
+        "text"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 49,
       "id": "openai/gpt-oss-120b",
       "canonicalSlug": "openai/gpt-oss-120b",
       "name": "gpt-oss-120b",
@@ -909,7 +928,7 @@
       ]
     },
     {
-      "rank": 49,
+      "rank": 50,
       "id": "google/gemma-4-26b-a4b-it",
       "canonicalSlug": "google/gemma-4-26b-a4b-it-20260403",
       "name": "Gemma 4 26B A4B",
@@ -922,23 +941,6 @@
         "image",
         "text",
         "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 50,
-      "id": "deepseek/deepseek-v4-pro",
-      "canonicalSlug": "deepseek/deepseek-v4-pro-20260423",
-      "name": "DeepSeek V4 Pro 0423",
-      "provider": "DeepSeek",
-      "providerSlug": "deepseek",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.888188,
-      "outputPerMillion": 1.5082,
-      "inputModalities": [
-        "text"
       ],
       "outputModalities": [
         "text"
