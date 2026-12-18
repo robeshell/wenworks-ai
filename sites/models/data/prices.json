@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:02:56.492Z",
+  "updatedAt": "2026-12-18T05:52:48.016Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -955,6 +955,20 @@
       "huggingFaceUrl": null
     },
     {
+      "id": "mistral-5-0-flash",
+      "modelId": "44cb7922-27b5-4333-b054-108e6178a519",
+      "name": "Mistral 5 Flash (Max)",
+      "provider": "Mistral",
+      "creatorLogo": "/img/logos/mistral.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.21,
+      "outputPerMillion": 0.6,
+      "intelligenceIndex": 40,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-17",
+      "huggingFaceUrl": null
+    },
+    {
       "id": "minimax-m4-high",
       "modelId": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
       "name": "MiniMax-M4 (High)",
@@ -1064,6 +1078,20 @@
       "intelligenceIndex": 37,
       "isOpenWeights": false,
       "releaseDate": "2026-09-02",
+      "huggingFaceUrl": null
+    },
+    {
+      "id": "mistral-5-0-nano",
+      "modelId": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "name": "Mistral 5 Nano (Max)",
+      "provider": "Mistral",
+      "creatorLogo": "/img/logos/mistral.svg",
+      "contextLength": null,
+      "inputPerMillion": 0.1,
+      "outputPerMillion": 0.3,
+      "intelligenceIndex": 36,
+      "isOpenWeights": null,
+      "releaseDate": "2026-12-17",
       "huggingFaceUrl": null
     },
     {
