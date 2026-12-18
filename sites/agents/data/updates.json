@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-18",
+  "agent": "Claude Code",
+  "type": "renamed",
+  "title": "Claude apps gateway 支出限额",
+  "url": "https://code.claude.com/docs/zh-CN/claude-apps-gateway-spend-limits"
+ },
+ {
+  "date": "2026-12-18",
+  "agent": "Codex",
+  "type": "added",
+  "title": "Get started with Daybreak Red Team",
+  "url": "https://learn.chatgpt.com/docs/security/daybreak-red-team"
+ },
+ {
   "date": "2026-12-17",
   "agent": "Claude Code",
   "type": "renamed",
