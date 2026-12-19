@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-19",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Custom themes",
+  "url": "https://antigravity.google/docs/themes"
+ },
+ {
+  "date": "2026-12-19",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Build an interactive quarterly review hub",
+  "url": "https://antigravity.google/docs/learn/build-interactive-quarterly-review"
+ },
+ {
+  "date": "2026-12-19",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Migrate from Jules",
+  "url": "https://antigravity.google/docs/migration/jules"
+ },
+ {
   "date": "2026-12-18",
   "agent": "Claude Code",
   "type": "renamed",
