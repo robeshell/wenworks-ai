@@ -1,5 +1,75 @@
 [
  {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "自托管 Agent Proxy",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "设置自托管 Agent Proxy",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-setup"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "将自托管 Agent Proxy 部署到生产环境",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-deploy"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "自托管 Agent Proxy 的凭据",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-credentials"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "自托管 Agent Proxy 的请求 hook 与脱敏",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-hooks"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "自托管 Agent Proxy 向 Anthropic 发送的内容",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-data"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "更新自托管 Agent Proxy 及故障排除",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-troubleshooting"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Claude Code",
+  "type": "added",
+  "title": "自托管 Agent Proxy 参考",
+  "url": "https://code.claude.com/docs/zh-CN/self-hosted-agent-proxy-reference"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Build MCP servers",
+  "url": "https://antigravity.google/docs/build-mcp-servers"
+ },
+ {
+  "date": "2026-12-20",
+  "agent": "Antigravity CLI",
+  "type": "price",
+  "title": "官方定价页上的价格数字有变化，本站价格表可能需要更新",
+  "url": "https://antigravity.google/pricing"
+ },
+ {
   "date": "2026-12-19",
   "agent": "Antigravity CLI",
   "type": "added",
