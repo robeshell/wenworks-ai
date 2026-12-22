@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-22",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Antigravity Mobile overview",
+  "url": "https://antigravity.google/docs/mobile/overview"
+ },
+ {
+  "date": "2026-12-22",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Get started with Antigravity Mobile",
+  "url": "https://antigravity.google/docs/mobile/getting-started"
+ },
+ {
+  "date": "2026-12-22",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Mobile workflows and UI",
+  "url": "https://antigravity.google/docs/mobile/workflows"
+ },
+ {
+  "date": "2026-12-22",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Agent View",
+  "url": "https://antigravity.google/docs/cli/agent-view"
+ },
+ {
   "date": "2026-12-20",
   "agent": "Claude Code",
   "type": "added",
