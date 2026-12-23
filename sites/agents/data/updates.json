@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-23",
+  "agent": "Codex",
+  "type": "added",
+  "title": "Take meeting notes with your dot",
+  "url": "https://learn.chatgpt.com/docs/dots/meetings"
+ },
+ {
   "date": "2026-12-22",
   "agent": "Antigravity CLI",
   "type": "added",
