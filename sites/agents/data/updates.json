@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-24",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Deploy and host apps",
+  "url": "https://antigravity.google/docs/apps"
+ },
+ {
+  "date": "2026-12-24",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Web UI (--hub)",
+  "url": "https://antigravity.google/docs/cli/hub"
+ },
+ {
   "date": "2026-12-23",
   "agent": "Codex",
   "type": "added",
