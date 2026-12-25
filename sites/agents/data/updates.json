@@ -1,5 +1,117 @@
 [
  {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "App panels and split view",
+  "url": "https://antigravity.google/docs/side-panel"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Implementation plan",
+  "url": "https://antigravity.google/docs/implementation-plan"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "CLI setup and quick tips",
+  "url": "https://antigravity.google/docs/cli/using"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "added",
+  "title": "Build and host your own shareable main street",
+  "url": "https://antigravity.google/docs/learn/build-cozy-main-street"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Editor agent side panel",
+  "url": "https://antigravity.google/docs/ide/agent-side-panel"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Migrate from Gemini CLI",
+  "url": "https://antigravity.google/docs/cli/gcli-migration"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Agent settings",
+  "url": "https://antigravity.google/docs/agent-settings"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Artifact review",
+  "url": "https://antigravity.google/docs/artifact-review"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "ACP server (agy acp)",
+  "url": "https://antigravity.google/docs/cli/acp"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Reviewing artifacts",
+  "url": "https://antigravity.google/docs/cli/artifacts"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Terminal title customization",
+  "url": "https://antigravity.google/docs/cli/title"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Code search command (/codesearch)",
+  "url": "https://antigravity.google/docs/cli/commands/codesearch"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Browser recordings",
+  "url": "https://antigravity.google/docs/ide/browser-recordings"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Overview",
+  "url": "https://antigravity.google/docs/ide/browser"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Allowlist and denylist",
+  "url": "https://antigravity.google/docs/ide/allowlist-denylist"
+ },
+ {
+  "date": "2026-12-25",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "Chrome profile",
+  "url": "https://antigravity.google/docs/ide/separate-chrome-profile"
+ },
+ {
   "date": "2026-12-24",
   "agent": "Antigravity CLI",
   "type": "added",
