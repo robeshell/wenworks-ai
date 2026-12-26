@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:36:42.162Z",
+  "updatedAt": "2026-12-26T17:50:25.586Z",
   "source": "OpenRouter",
   "window": "top-weekly",
   "items": [
@@ -47,8 +47,8 @@
       "provider": "DeepSeek",
       "providerSlug": "deepseek",
       "contextLength": 1048576,
-      "inputPerMillion": 0.13,
-      "outputPerMillion": 0.59,
+      "inputPerMillion": 0.049999999999999996,
+      "outputPerMillion": 0.24,
       "inputModalities": [
         "text",
         "image"
@@ -59,6 +59,24 @@
     },
     {
       "rank": 4,
+      "id": "tencent/hy4.1-flash",
+      "canonicalSlug": "tencent/hy4.1-flash-20261224",
+      "name": "Hy4.1 flash",
+      "provider": "Tencent",
+      "providerSlug": "tencent",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.035,
+      "outputPerMillion": 0.14049999999999999,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 5,
       "id": "openai/gpt-6-luna",
       "canonicalSlug": "openai/gpt-6-luna-20260922",
       "name": "GPT-6 Luna",
@@ -71,24 +89,6 @@
         "file",
         "image",
         "text"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 5,
-      "id": "tencent/hy4.1-flash",
-      "canonicalSlug": "tencent/hy4.1-flash-20261224",
-      "name": "Hy4.1 flash",
-      "provider": "Tencent",
-      "providerSlug": "tencent",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.035,
-      "outputPerMillion": 0.14049999999999999,
-      "inputModalities": [
-        "text",
-        "image"
       ],
       "outputModalities": [
         "text"
@@ -292,8 +292,8 @@
       "provider": "MiniMax",
       "providerSlug": "minimax",
       "contextLength": 1048576,
-      "inputPerMillion": 0.15,
-      "outputPerMillion": 0.6,
+      "inputPerMillion": 0.075,
+      "outputPerMillion": 0.3,
       "inputModalities": [
         "text",
         "image",
@@ -738,6 +738,25 @@
     },
     {
       "rank": 40,
+      "id": "anthropic/claude-sonnet-5.6",
+      "canonicalSlug": "anthropic/claude-sonnet-5.6-20261221",
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "providerSlug": "anthropic",
+      "contextLength": 1000000,
+      "inputPerMillion": 2,
+      "outputPerMillion": 10,
+      "inputModalities": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputModalities": [
+        "text"
+      ]
+    },
+    {
+      "rank": 41,
       "id": "google/gemini-helium",
       "canonicalSlug": "google/gemini-helium-20261218",
       "name": "Gemini Helium",
@@ -752,25 +771,6 @@
         "image",
         "text",
         "video"
-      ],
-      "outputModalities": [
-        "text"
-      ]
-    },
-    {
-      "rank": 41,
-      "id": "anthropic/claude-sonnet-5.6",
-      "canonicalSlug": "anthropic/claude-sonnet-5.6-20261221",
-      "name": "Claude Sonnet 5.6",
-      "provider": "Anthropic",
-      "providerSlug": "anthropic",
-      "contextLength": 1000000,
-      "inputPerMillion": 2,
-      "outputPerMillion": 10,
-      "inputModalities": [
-        "text",
-        "image",
-        "file"
       ],
       "outputModalities": [
         "text"
@@ -868,17 +868,18 @@
     },
     {
       "rank": 47,
-      "id": "tencent/hy4",
-      "canonicalSlug": "tencent/hy4-20261104",
-      "name": "Hy4",
-      "provider": "Tencent",
-      "providerSlug": "tencent",
-      "contextLength": 1048576,
-      "inputPerMillion": 0.417,
-      "outputPerMillion": 1.2505,
+      "id": "google/gemma-4-26b-a4b-it",
+      "canonicalSlug": "google/gemma-4-26b-a4b-it-20260403",
+      "name": "Gemma 4 26B A4B",
+      "provider": "Google",
+      "providerSlug": "google",
+      "contextLength": 262144,
+      "inputPerMillion": 0.056249999999999994,
+      "outputPerMillion": 0.16875,
       "inputModalities": [
+        "image",
         "text",
-        "image"
+        "video"
       ],
       "outputModalities": [
         "text"
@@ -905,18 +906,17 @@
     },
     {
       "rank": 49,
-      "id": "google/gemma-4-26b-a4b-it",
-      "canonicalSlug": "google/gemma-4-26b-a4b-it-20260403",
-      "name": "Gemma 4 26B A4B",
-      "provider": "Google",
-      "providerSlug": "google",
-      "contextLength": 262144,
-      "inputPerMillion": 0.056249999999999994,
-      "outputPerMillion": 0.16875,
+      "id": "tencent/hy4",
+      "canonicalSlug": "tencent/hy4-20261104",
+      "name": "Hy4",
+      "provider": "Tencent",
+      "providerSlug": "tencent",
+      "contextLength": 1048576,
+      "inputPerMillion": 0.417,
+      "outputPerMillion": 1.2505,
       "inputModalities": [
-        "image",
         "text",
-        "video"
+        "image"
       ],
       "outputModalities": [
         "text"
