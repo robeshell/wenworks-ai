@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-12-26",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Plans and AI credits",
+  "url": "https://antigravity.google/docs/plans"
+ },
+ {
+  "date": "2026-12-26",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Pay as you go (Gemini API)",
+  "url": "https://antigravity.google/docs/gemini-api"
+ },
+ {
+  "date": "2026-12-26",
+  "agent": "Antigravity CLI",
+  "type": "removed",
+  "title": "CLI AI credits",
+  "url": "https://antigravity.google/docs/cli/credits"
+ },
+ {
   "date": "2026-12-25",
   "agent": "Antigravity CLI",
   "type": "renamed",
