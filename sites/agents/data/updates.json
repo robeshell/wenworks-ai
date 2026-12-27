@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-27",
+  "agent": "Antigravity CLI",
+  "type": "renamed",
+  "title": "Gemini Admin Console",
+  "url": "https://antigravity.google/docs/business/gemini-admin-console"
+ },
+ {
   "date": "2026-12-26",
   "agent": "Antigravity CLI",
   "type": "renamed",
