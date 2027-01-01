@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:36:50.499Z",
+  "updatedAt": "2027-01-01T20:28:15.904Z",
   "source": "Artificial Analysis",
   "items": [
     {
@@ -91,7 +91,7 @@
       "modelId": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
       "name": "Grok 5 (High)",
       "provider": "SpaceX",
-      "creatorLogo": "",
+      "creatorLogo": "/img/logos/spacexai.svg",
       "contextLength": null,
       "inputPerMillion": 2,
       "outputPerMillion": 6,
@@ -105,7 +105,7 @@
       "modelId": "bdf5e5d1-4b0b-4324-b7af-b72549b1fd27",
       "name": "Grok 5 (Max)",
       "provider": "SpaceX",
-      "creatorLogo": "",
+      "creatorLogo": "/img/logos/spacexai.svg",
       "contextLength": null,
       "inputPerMillion": 2,
       "outputPerMillion": 6,
@@ -245,7 +245,7 @@
       "modelId": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
       "name": "Grok 5 (Medium)",
       "provider": "SpaceX",
-      "creatorLogo": "",
+      "creatorLogo": "/img/logos/spacexai.svg",
       "contextLength": null,
       "inputPerMillion": 2,
       "outputPerMillion": 6,
@@ -539,7 +539,7 @@
       "modelId": "c13a93ac-6049-4e35-88bb-82eab56800c3",
       "name": "Grok 5 (Low)",
       "provider": "SpaceX",
-      "creatorLogo": "",
+      "creatorLogo": "/img/logos/spacexai.svg",
       "contextLength": null,
       "inputPerMillion": 2,
       "outputPerMillion": 6,
